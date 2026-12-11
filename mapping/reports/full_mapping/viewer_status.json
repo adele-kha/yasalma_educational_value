@@ -1,0 +1,12 @@
+[
+  {
+    "split": "train",
+    "http_status": 500,
+    "error": "{\"error\":\"The server is busier than usual and the response is not ready yet. Please retry later.\"}"
+  },
+  {
+    "split": "test",
+    "http_status": 500,
+    "error": "{\"error\":\"The server is busier than usual and the response is not ready yet. Please retry later.\"}"
+  }
+]

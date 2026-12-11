@@ -1,0 +1,23 @@
+{
+  "repo_id": "yasalma/crawl-res-llm-annotation-10k-subset",
+  "url": "https://huggingface.co/datasets/yasalma/crawl-res-llm-annotation-10k-subset",
+  "revision": "47d4bfdd6a6e88b922b0c873e8f410e03bb28957",
+  "rows": 10000,
+  "match_label": "exact_match",
+  "pool_counts": {
+    "high_candidates": 4000,
+    "random_control": 1000,
+    "uncertain": 1000,
+    "none_candidates": 4000
+  },
+  "actual_heuristic_pools": {
+    "high_candidates": 4042,
+    "uncertain": 1920,
+    "none_candidates": 4038
+  },
+  "fallbacks": {},
+  "sample_sha256": "005051f3b3e3c402200b6fb4589f1e825c5cbca90328c01d9464b87d57b883ad",
+  "verified_current_mapping_rows": 10000,
+  "primary_text": "fineweb",
+  "published_at": "2026-11-19T15:36:27.557367+00:00"
+}

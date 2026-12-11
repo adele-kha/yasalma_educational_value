@@ -1,0 +1,286 @@
+{
+  "complete": true,
+  "selected": 100,
+  "successful": 100,
+  "groups": {
+    "high_original": {
+      "n": 20,
+      "labels": {
+        "None": 0,
+        "Minimal": 5,
+        "Basic": 3,
+        "Good": 12,
+        "Excellent": 0,
+        "Problematic Content": 0
+      },
+      "rates": {
+        "good_excellent": {
+          "count": 12,
+          "fraction": 0.6,
+          "wilson_95": [
+            0.3865815007622531,
+            0.781193467627183
+          ]
+        },
+        "basic_or_higher": {
+          "count": 15,
+          "fraction": 0.75,
+          "wilson_95": [
+            0.531299122381256,
+            0.8881382985923343
+          ]
+        },
+        "none": {
+          "count": 0,
+          "fraction": 0.0,
+          "wilson_95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "none_minimal": {
+          "count": 5,
+          "fraction": 0.25,
+          "wilson_95": [
+            0.11186170140766569,
+            0.468700877618744
+          ]
+        },
+        "problematic": {
+          "count": 0,
+          "fraction": 0.0,
+          "wilson_95": [
+            0,
+            0.16112515805281938
+          ]
+        }
+      }
+    },
+    "high_expanded": {
+      "n": 20,
+      "labels": {
+        "None": 0,
+        "Minimal": 12,
+        "Basic": 4,
+        "Good": 0,
+        "Excellent": 0,
+        "Problematic Content": 4
+      },
+      "rates": {
+        "good_excellent": {
+          "count": 0,
+          "fraction": 0.0,
+          "wilson_95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "basic_or_higher": {
+          "count": 4,
+          "fraction": 0.2,
+          "wilson_95": [
+            0.08065766257979806,
+            0.41601743225189364
+          ]
+        },
+        "none": {
+          "count": 0,
+          "fraction": 0.0,
+          "wilson_95": [
+            0,
+            0.16112515805281938
+          ]
+        },
+        "none_minimal": {
+          "count": 12,
+          "fraction": 0.6,
+          "wilson_95": [
+            0.3865815007622531,
+            0.781193467627183
+          ]
+        },
+        "problematic": {
+          "count": 4,
+          "fraction": 0.2,
+          "wilson_95": [
+            0.08065766257979806,
+            0.41601743225189364
+          ]
+        }
+      }
+    },
+    "none": {
+      "n": 40,
+      "labels": {
+        "None": 20,
+        "Minimal": 16,
+        "Basic": 3,
+        "Good": 1,
+        "Excellent": 0,
+        "Problematic Content": 0
+      },
+      "rates": {
+        "good_excellent": {
+          "count": 1,
+          "fraction": 0.025,
+          "wilson_95": [
+            0.0044268315026814095,
+            0.1288136896347409
+          ]
+        },
+        "basic_or_higher": {
+          "count": 4,
+          "fraction": 0.1,
+          "wilson_95": [
+            0.03957952868260638,
+            0.23051775227522298
+          ]
+        },
+        "none": {
+          "count": 20,
+          "fraction": 0.5,
+          "wilson_95": [
+            0.35199526933465386,
+            0.6480047306653461
+          ]
+        },
+        "none_minimal": {
+          "count": 36,
+          "fraction": 0.9,
+          "wilson_95": [
+            0.7694822477247771,
+            0.9604204713173936
+          ]
+        },
+        "problematic": {
+          "count": 0,
+          "fraction": 0.0,
+          "wilson_95": [
+            0,
+            0.08762160119728664
+          ]
+        }
+      }
+    },
+    "uncertain": {
+      "n": 10,
+      "labels": {
+        "None": 2,
+        "Minimal": 6,
+        "Basic": 2,
+        "Good": 0,
+        "Excellent": 0,
+        "Problematic Content": 0
+      },
+      "rates": {
+        "good_excellent": {
+          "count": 0,
+          "fraction": 0.0,
+          "wilson_95": [
+            0,
+            0.2775327998628892
+          ]
+        },
+        "basic_or_higher": {
+          "count": 2,
+          "fraction": 0.2,
+          "wilson_95": [
+            0.05668215145437519,
+            0.5098375284633583
+          ]
+        },
+        "none": {
+          "count": 2,
+          "fraction": 0.2,
+          "wilson_95": [
+            0.05668215145437519,
+            0.5098375284633583
+          ]
+        },
+        "none_minimal": {
+          "count": 8,
+          "fraction": 0.8,
+          "wilson_95": [
+            0.49016247153664183,
+            0.9433178485456247
+          ]
+        },
+        "problematic": {
+          "count": 0,
+          "fraction": 0.0,
+          "wilson_95": [
+            0,
+            0.2775327998628892
+          ]
+        }
+      }
+    },
+    "random_control": {
+      "n": 10,
+      "labels": {
+        "None": 1,
+        "Minimal": 7,
+        "Basic": 1,
+        "Good": 1,
+        "Excellent": 0,
+        "Problematic Content": 0
+      },
+      "rates": {
+        "good_excellent": {
+          "count": 1,
+          "fraction": 0.1,
+          "wilson_95": [
+            0.017876213095072896,
+            0.4041500267952385
+          ]
+        },
+        "basic_or_higher": {
+          "count": 2,
+          "fraction": 0.2,
+          "wilson_95": [
+            0.05668215145437519,
+            0.5098375284633583
+          ]
+        },
+        "none": {
+          "count": 1,
+          "fraction": 0.1,
+          "wilson_95": [
+            0.017876213095072896,
+            0.4041500267952385
+          ]
+        },
+        "none_minimal": {
+          "count": 8,
+          "fraction": 0.8,
+          "wilson_95": [
+            0.49016247153664183,
+            0.9433178485456247
+          ]
+        },
+        "problematic": {
+          "count": 0,
+          "fraction": 0.0,
+          "wilson_95": [
+            0,
+            0.2775327998628892
+          ]
+        }
+      }
+    }
+  },
+  "weighted_high_rates": {
+    "good_excellent": 0.14429999999999998,
+    "basic_or_higher": 0.332275
+  },
+  "usage": {
+    "completion_tokens": 90785,
+    "prompt_tokens": 331812,
+    "total_tokens": 422597,
+    "reasoning_tokens": 81915,
+    "prompt_cache_hit_tokens": 136576,
+    "prompt_cache_miss_tokens": 195236
+  },
+  "failed_ids": [],
+  "human_review_performed": false
+}

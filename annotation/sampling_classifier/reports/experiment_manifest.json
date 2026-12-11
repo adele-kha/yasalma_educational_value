@@ -1,0 +1,42 @@
+{
+  "config": {
+    "seed": 20261123,
+    "input": "golden_plus_500_qwen.csv",
+    "folds": 5,
+    "holdout_fraction": 0.2,
+    "group_cosine_screen": 0.6,
+    "group_jaccard": 0.8,
+    "group_containment": 0.9,
+    "group_min_chars": 200,
+    "ngram_range": [
+      3,
+      5
+    ],
+    "max_features": 60000,
+    "min_df": 3,
+    "C": 2.0,
+    "max_iter": 600,
+    "pilot_training_weight": 0.5,
+    "precision_k": [
+      25,
+      50,
+      100
+    ],
+    "bootstrap_replicates": 1000,
+    "primary_setup": "combined",
+    "primary_features": "text_heuristics",
+    "scoring_gate": {
+      "pilot_p50_improvement": 0.1,
+      "require_positive_bootstrap_lower_bound_both_cv_schemes": true,
+      "minimum_golden_macro_f1": 0.5
+    }
+  },
+  "input_sha256": "43cdaadab2745ececcabfd6aeee5d9864af9c5a4260e873f097dfa99058670cc",
+  "code_sha256": "40ac274e3eb7e2045721d499931c3b60a8b65c6d3ba9b49f565c08d86ef56bb8",
+  "sklearn": "1.9.1",
+  "feature_code_sha256": {
+    "sampling/crawlres_features.py": "7ca462a13a7a0901ae156816623ab2ccd08f7721520cb797c163e5fff4b9750e",
+    "sampling/exact_high_rules.py": "7f0ec99c6f310aa3840a7c11ff9107fac8bd8c4826734c9c4800a62e94627871",
+    "mapping/text_utils.py": "7809f94033ef4073d5692123f7fa7b7ab4190c3f44ee89e2a18849af84503ccf"
+  }
+}

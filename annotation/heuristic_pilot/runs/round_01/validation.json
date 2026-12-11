@@ -1,0 +1,14 @@
+{
+  "rows": 100,
+  "selected_ids_match": true,
+  "unique_ids": 100,
+  "overlap_with_earlier_round_ids": 0,
+  "overlap_with_earlier_round_texts": 0,
+  "overlap_with_earlier_round_fineweb_ids": 0,
+  "successful_responses": 100,
+  "full_fineweb_text_preserved": true,
+  "exact_matches_only": true,
+  "original_sample_sha_verified": true,
+  "reason_word_limit_warnings": 1,
+  "hf_modified": false
+}

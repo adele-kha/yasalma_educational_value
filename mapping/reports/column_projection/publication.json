@@ -1,0 +1,333 @@
+{
+  "train_rows": 5596297,
+  "test_rows": 1557,
+  "match_labels": {
+    "not_found": 3885489,
+    "same_page": 1499575,
+    "near_match": 18730,
+    "exact_match": 142520,
+    "weak_match": 49983
+  },
+  "directions": {
+    "paired": 1710808,
+    "crawl_only": 3143808,
+    "fineweb_only": 741681
+  },
+  "train_crawl_records": 4242258,
+  "train_paired_crawl_records": 1098450,
+  "train_fineweb_records": 1868133,
+  "train_paired_fineweb_records": 1126452,
+  "quarantine": {
+    "crawl_records": 23328,
+    "fineweb_records": 53240,
+    "iterations": 7,
+    "source_crawl_records": 4265586,
+    "source_fineweb_records": 1921373
+  },
+  "verified_train_files": 215,
+  "source_repositories": {
+    "reference": {
+      "repo": "data-is-better-together/fineweb-c",
+      "revision": "913fc6250ca94f032bce31a6e5fa9363ea27ba73",
+      "files": [
+        {
+          "path": "metadata/README.md",
+          "bytes": 7216
+        },
+        {
+          "path": "metadata/source-manifest.json",
+          "bytes": 35857
+        },
+        {
+          "path": "with_metadata/train-00000-of-00001.parquet",
+          "bytes": 170341889
+        }
+      ]
+    },
+    "fineweb": {
+      "repo": "HuggingFaceFW/fineweb-2",
+      "revision": "af9c13333eb981300149d5ca60a8e9d659b276b9",
+      "files": [
+        {
+          "path": "data/tat_Cyrl/test/000_00000.parquet",
+          "bytes": 6380107
+        },
+        {
+          "path": "data/tat_Cyrl/train/000_00000.parquet",
+          "bytes": 513155438
+        },
+        {
+          "path": "data/tat_Cyrl_removed/train/000_00000.parquet",
+          "bytes": 1917806723
+        }
+      ]
+    },
+    "crawl": {
+      "repo": "yasalma/crawl-res",
+      "revision": "dc8f0d22c2287e5f8214b26992d87a176aa454a4",
+      "files": [
+        {
+          "path": "data/000_00000.parquet",
+          "bytes": 29143097
+        },
+        {
+          "path": "data/000_00001.parquet",
+          "bytes": 27510754
+        },
+        {
+          "path": "data/000_00002.parquet",
+          "bytes": 30651618
+        },
+        {
+          "path": "data/000_00003.parquet",
+          "bytes": 28419619
+        },
+        {
+          "path": "data/000_00004.parquet",
+          "bytes": 28621416
+        },
+        {
+          "path": "data/000_00005.parquet",
+          "bytes": 27142570
+        },
+        {
+          "path": "data/000_00006.parquet",
+          "bytes": 20874643
+        },
+        {
+          "path": "data/000_00007.parquet",
+          "bytes": 20580659
+        },
+        {
+          "path": "data/000_00008.parquet",
+          "bytes": 20479241
+        },
+        {
+          "path": "data/000_00009.parquet",
+          "bytes": 20066296
+        },
+        {
+          "path": "data/000_00010.parquet",
+          "bytes": 21747721
+        },
+        {
+          "path": "data/000_00011.parquet",
+          "bytes": 23551229
+        },
+        {
+          "path": "data/000_00012.parquet",
+          "bytes": 22718525
+        },
+        {
+          "path": "data/000_00013.parquet",
+          "bytes": 22978001
+        },
+        {
+          "path": "data/000_00014.parquet",
+          "bytes": 23608718
+        },
+        {
+          "path": "data/000_00015.parquet",
+          "bytes": 23380690
+        },
+        {
+          "path": "data/000_00016.parquet",
+          "bytes": 20860313
+        },
+        {
+          "path": "data/000_00017.parquet",
+          "bytes": 22468401
+        },
+        {
+          "path": "data/000_00018.parquet",
+          "bytes": 22353098
+        },
+        {
+          "path": "data/000_00019.parquet",
+          "bytes": 24386689
+        },
+        {
+          "path": "data/000_00020.parquet",
+          "bytes": 18830913
+        },
+        {
+          "path": "data/000_00021.parquet",
+          "bytes": 19540322
+        },
+        {
+          "path": "data/000_00022.parquet",
+          "bytes": 17954493
+        },
+        {
+          "path": "data/000_00023.parquet",
+          "bytes": 18151864
+        },
+        {
+          "path": "data/000_00024.parquet",
+          "bytes": 182287217
+        },
+        {
+          "path": "data/000_00025.parquet",
+          "bytes": 274290957
+        },
+        {
+          "path": "data/000_00026.parquet",
+          "bytes": 191253607
+        },
+        {
+          "path": "data/000_00027.parquet",
+          "bytes": 189255609
+        },
+        {
+          "path": "data/000_00028.parquet",
+          "bytes": 328343617
+        },
+        {
+          "path": "data/000_00029.parquet",
+          "bytes": 439672593
+        },
+        {
+          "path": "data/000_00030.parquet",
+          "bytes": 172737246
+        },
+        {
+          "path": "data/000_00031.parquet",
+          "bytes": 323674586
+        },
+        {
+          "path": "data/000_00032.parquet",
+          "bytes": 339886821
+        },
+        {
+          "path": "data/000_00033.parquet",
+          "bytes": 190304325
+        },
+        {
+          "path": "data/000_00034.parquet",
+          "bytes": 134715608
+        },
+        {
+          "path": "data/000_00035.parquet",
+          "bytes": 39712142
+        },
+        {
+          "path": "data/000_00036.parquet",
+          "bytes": 38620563
+        },
+        {
+          "path": "data/000_00037.parquet",
+          "bytes": 39424805
+        },
+        {
+          "path": "data/000_00038.parquet",
+          "bytes": 3932157
+        },
+        {
+          "path": "data/000_00039.parquet",
+          "bytes": 4052655
+        },
+        {
+          "path": "data/000_00040.parquet",
+          "bytes": 4516421
+        },
+        {
+          "path": "data/000_00041.parquet",
+          "bytes": 4599861
+        },
+        {
+          "path": "data/000_00042.parquet",
+          "bytes": 4277152
+        },
+        {
+          "path": "data/000_00043.parquet",
+          "bytes": 4937120
+        },
+        {
+          "path": "data/000_00044.parquet",
+          "bytes": 4158759
+        },
+        {
+          "path": "data/000_00045.parquet",
+          "bytes": 3967332
+        },
+        {
+          "path": "data/000_00046.parquet",
+          "bytes": 39667249
+        },
+        {
+          "path": "data/000_00047.parquet",
+          "bytes": 37090241
+        },
+        {
+          "path": "data/000_00048.parquet",
+          "bytes": 7168981
+        },
+        {
+          "path": "data/000_00049.parquet",
+          "bytes": 7097262
+        }
+      ]
+    }
+  },
+  "no_new_educational_annotations": true,
+  "revision": "202b08e58f0615f1c1db1acbd372ce2c56188f9a",
+  "url": "https://huggingface.co/datasets/yasalma/mapped-crawlres-fineweb",
+  "published_at": "2026-11-19T11:37:38.798281+00:00",
+  "data_revision": "b72fb5d3cd232921ebc8e1a859e104ad7528cac0",
+  "description_updated_at": "2026-11-19T11:39:45.188750+00:00",
+  "test_match_labels": {
+    "near_match": 226,
+    "same_page": 1073,
+    "exact_match": 151,
+    "weak_match": 47,
+    "not_found": 60
+  },
+  "split_columns": {
+    "train": [
+      "fineweb_id",
+      "fineweb_text",
+      "fineweb_urls",
+      "upstream_fineweb_id",
+      "upstream_fineweb_url",
+      "crawl_res_id",
+      "crawl_res_url",
+      "crawl_res_text",
+      "match_label",
+      "mapping_direction"
+    ],
+    "test": [
+      "fineweb_id",
+      "fineweb_text",
+      "fineweb_urls",
+      "upstream_fineweb_id",
+      "upstream_fineweb_url",
+      "crawl_res_id",
+      "crawl_res_url",
+      "crawl_res_text",
+      "match_label",
+      "mapping_direction",
+      "human_educational_value",
+      "human_educational_value_labels",
+      "human_educational_value_raw_labels",
+      "human_educational_value_three_classes",
+      "human_educational_value_four_classes",
+      "human_annotator_ids",
+      "qwen_educational_value",
+      "qwen_educational_value_labels",
+      "qwen_educational_value_raw_labels",
+      "qwen_educational_value_three_classes",
+      "qwen_educational_value_four_classes",
+      "qwen_model",
+      "muse_educational_value",
+      "muse_educational_value_labels",
+      "muse_educational_value_raw_labels",
+      "muse_educational_value_three_classes",
+      "muse_educational_value_four_classes",
+      "muse_model"
+    ]
+  },
+  "projection_source_revision": "20bddcdcd0b1e5286d2ccf0645ecc8c9d9da1c60",
+  "retained_column_values_preserved": true,
+  "all_remote_sha256_verified": true,
+  "golden_label_statistics_markdown": "\n## Golden-test label statistics\n\nThese distributions describe **test only**.\n\n## Educational-label representation by match outcome\n\nThis analysis uses all **1,557 golden rows**, counted once each. Groups: **151 exact**, **1,346 non-exact mapped**, and **60 unmatched**. Non-exact mapped excludes unmatched rows.\n\nEach cell gives the label count and its percentage within that column\u2019s group. For non-exact and unmatched groups, the final number is the **representation ratio**: label share in that group divided by its share in the full golden dataset. **Above 1\u00d7 means overrepresented; below 1\u00d7 means underrepresented.** The comparison baseline is the full golden set, not the much smaller exact-match subset.\n\nHuman disagreement rows are shown as a separate non-class category, so every group uses its full row count as denominator. Model tables use the existing labels assigned to the golden text; transferred labels are not additional independent annotations.\n\n### Human\n\n| Educational value | All golden | Exact | Non-exact mapped (ratio) | Unmatched (ratio) |\n|---|---:|---:|---:|---:|\n| None | 569 (36.5%) | 72 (47.7%) | 470 (34.9%); 0.96\u00d7 | 27 (45.0%); 1.23\u00d7 |\n| Minimal | 340 (21.8%) | 37 (24.5%) | 292 (21.7%); 0.99\u00d7 | 11 (18.3%); 0.84\u00d7 |\n| Basic | 526 (33.8%) | 28 (18.5%) | 490 (36.4%); 1.08\u00d7 | 8 (13.3%); 0.39\u00d7 |\n| Good | 60 (3.9%) | 8 (5.3%) | 52 (3.9%); 1.00\u00d7 | 0 (0.0%); 0.00\u00d7 |\n| Excellent | 20 (1.3%) | 1 (0.7%) | 19 (1.4%); 1.10\u00d7 | 0 (0.0%); 0.00\u00d7 |\n| Problematic Content | 39 (2.5%) | 5 (3.3%) | 21 (1.6%); 0.62\u00d7 | 13 (21.7%); 8.65\u00d7 |\n| No single human label (disagreement) | 3 (0.2%) | 0 (0.0%) | 2 (0.1%); 0.77\u00d7 | 1 (1.7%); 8.65\u00d7 |\n\n### Qwen3.8-27B\n\n| Educational value | All golden | Exact | Non-exact mapped (ratio) | Unmatched (ratio) |\n|---|---:|---:|---:|---:|\n| None | 387 (24.9%) | 57 (37.7%) | 309 (23.0%); 0.92\u00d7 | 21 (35.0%); 1.41\u00d7 |\n| Minimal | 469 (30.1%) | 54 (35.8%) | 402 (29.9%); 0.99\u00d7 | 13 (21.7%); 0.72\u00d7 |\n| Basic | 511 (32.8%) | 22 (14.6%) | 478 (35.5%); 1.08\u00d7 | 11 (18.3%); 0.56\u00d7 |\n| Good | 166 (10.7%) | 15 (9.9%) | 150 (11.1%); 1.05\u00d7 | 1 (1.7%); 0.16\u00d7 |\n| Excellent | 2 (0.1%) | 0 (0.0%) | 2 (0.1%); 1.16\u00d7 | 0 (0.0%); 0.00\u00d7 |\n| Problematic Content | 22 (1.4%) | 3 (2.0%) | 5 (0.4%); 0.26\u00d7 | 14 (23.3%); 16.51\u00d7 |\n\n### Muse Spark Open\n\n| Educational value | All golden | Exact | Non-exact mapped (ratio) | Unmatched (ratio) |\n|---|---:|---:|---:|---:|\n| None | 641 (41.2%) | 84 (55.6%) | 529 (39.3%); 0.95\u00d7 | 28 (46.7%); 1.13\u00d7 |\n| Minimal | 217 (13.9%) | 27 (17.9%) | 187 (13.9%); 1.00\u00d7 | 3 (5.0%); 0.36\u00d7 |\n| Basic | 387 (24.9%) | 16 (10.6%) | 359 (26.7%); 1.07\u00d7 | 12 (20.0%); 0.80\u00d7 |\n| Good | 277 (17.8%) | 21 (13.9%) | 255 (18.9%); 1.06\u00d7 | 1 (1.7%); 0.09\u00d7 |\n| Excellent | 14 (0.9%) | 0 (0.0%) | 14 (1.0%); 1.16\u00d7 | 0 (0.0%); 0.00\u00d7 |\n| Problematic Content | 21 (1.3%) | 3 (2.0%) | 2 (0.1%); 0.11\u00d7 | 16 (26.7%); 19.77\u00d7 |\n\nThese are descriptive distributions, not significance tests or evidence that educational value causes a matching outcome. Rare classes and the 60-row unmatched group can have large ratios based on only a few documents; inspect the counts alongside ratios.\n\nThe tables above show original educational classes. Both merged-class label schemes remain available as columns in the test configuration.\n"
+}

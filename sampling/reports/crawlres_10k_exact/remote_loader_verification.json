@@ -1,0 +1,9 @@
+{
+  "revision": "47d4bfdd6a6e88b922b0c873e8f410e03bb28957",
+  "rows": 10000,
+  "columns": 52,
+  "streaming_loader_passed": true,
+  "primary_fineweb_verified": true,
+  "local_sample_removed": true,
+  "local_cache_removed": true
+}

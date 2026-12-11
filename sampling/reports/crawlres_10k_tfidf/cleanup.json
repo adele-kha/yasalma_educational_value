@@ -1,0 +1,7 @@
+{
+  "removed": [
+    "crawlres_sample_10k_tfidf",
+    "sampling/cache/crawlres_10k_tfidf"
+  ],
+  "existing_golden_and_pilot_inputs_preserved": true
+}

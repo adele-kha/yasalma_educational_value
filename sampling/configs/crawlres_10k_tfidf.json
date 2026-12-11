@@ -1,0 +1,15 @@
+{
+  "cache_dir": "sampling/cache/crawlres_10k_tfidf",
+  "output_dir": "crawlres_sample_10k_tfidf",
+  "pools": {"fixed_pilot": 500, "good_excellent_ranked": 5000, "none_ranked": 2500, "minimal_basic_ranked": 1000, "random_control": 500, "uncertainty": 400, "problematic_diagnostic": 100},
+  "ranking_band_size": 500,
+  "scoring_batch_size": 256,
+  "mapping_audit_workers": 4,
+  "model_training_source": "golden_plus_500_qwen.csv",
+  "model_C": 2.0,
+  "model_max_iter": 1200,
+  "model_pilot_weight": 0.5,
+  "model_max_features": 60000,
+  "model_min_df": 3,
+  "model_ngram_range": [3, 5]
+}

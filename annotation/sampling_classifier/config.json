@@ -1,0 +1,25 @@
+{
+  "seed": 20261123,
+  "input": "golden_plus_500_qwen.csv",
+  "folds": 5,
+  "holdout_fraction": 0.2,
+  "group_cosine_screen": 0.6,
+  "group_jaccard": 0.8,
+  "group_containment": 0.9,
+  "group_min_chars": 200,
+  "ngram_range": [3, 5],
+  "max_features": 60000,
+  "min_df": 3,
+  "C": 2.0,
+  "max_iter": 600,
+  "pilot_training_weight": 0.5,
+  "precision_k": [25, 50, 100],
+  "bootstrap_replicates": 1000,
+  "primary_setup": "combined",
+  "primary_features": "text_heuristics",
+  "scoring_gate": {
+    "pilot_p50_improvement": 0.1,
+    "require_positive_bootstrap_lower_bound_both_cv_schemes": true,
+    "minimum_golden_macro_f1": 0.5
+  }
+}

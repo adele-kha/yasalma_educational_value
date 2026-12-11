@@ -1,0 +1,39 @@
+{
+  "total": 2057,
+  "source_labels": {
+    "golden": {
+      "None": 569,
+      "Problematic Content": 39,
+      "Minimal–Basic": 866,
+      "Good–Excellent": 80,
+      "ambiguous": 3
+    },
+    "pilot": {
+      "Minimal–Basic": 266,
+      "None": 164,
+      "Good–Excellent": 54,
+      "Problematic Content": 16
+    }
+  },
+  "development_source_labels": {
+    "golden": {
+      "None": 455,
+      "Minimal–Basic": 692,
+      "Good–Excellent": 64,
+      "Problematic Content": 32
+    },
+    "pilot": {
+      "Minimal–Basic": 266,
+      "None": 164,
+      "Good–Excellent": 54,
+      "Problematic Content": 16
+    }
+  },
+  "holdout_golden": 311,
+  "holdout_pilot": 0,
+  "ambiguous_excluded": [
+    "a6d99dba-3318-4926-8e79-7cd77691be72",
+    "b8a5d8b0-4f54-4cdb-a971-bd650e8fc1c2",
+    "17273882-ea82-4564-b7c9-f3aec1fcb902"
+  ]
+}

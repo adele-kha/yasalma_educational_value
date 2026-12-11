@@ -1,0 +1,20 @@
+{
+  "justified": false,
+  "predeclared_checks": {
+    "duplicate_grouped": {
+      "pilot_p50_gain": 0.19999999999999996,
+      "bootstrap_lower": 0.05999999999999994,
+      "golden_macro_f1": 0.5514627153469259
+    },
+    "source_disjoint": {
+      "pilot_p50_gain": 0.21999999999999997,
+      "bootstrap_lower": 0.05999999999999994,
+      "golden_macro_f1": 0.4406764818925251
+    }
+  },
+  "interpretation": "Exploratory development evidence only; pilot design weighting targets the OLD 10k distribution, not the full 140k. No calibrated candidate class-yield estimate follows from softmax probabilities.",
+  "full_candidate_scoring_performed": false,
+  "existing_10k_modified": false,
+  "new_llm_calls": 0,
+  "holdout_evaluated": false
+}

@@ -1,0 +1,11 @@
+{
+  "scanned": 5596297,
+  "valid": 142520,
+  "protected": 334,
+  "eligible_unique": 140617,
+  "length_quantiles": [
+    579,
+    1299
+  ],
+  "exclusion_iterations": 1
+}

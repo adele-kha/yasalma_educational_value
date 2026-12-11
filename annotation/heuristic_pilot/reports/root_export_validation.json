@@ -1,0 +1,18 @@
+{
+  "csv": "golden_plus_500_qwen.csv",
+  "heuristics": "current_heuristics.txt",
+  "rows": 2057,
+  "subsets": {
+    "golden": 1557,
+    "pilot": 500
+  },
+  "qwen_labelled": 2057,
+  "golden_human_disagreements": 3,
+  "unique_pilot_full_texts": 500,
+  "golden_pilot_full_text_overlap": 0,
+  "csv_round_trip_preserves_all_full_texts": true,
+  "csv_sha256": "43cdaadab2745ececcabfd6aeee5d9864af9c5a4260e873f097dfa99058670cc",
+  "heuristics_sha256": "192b71c8e0fad8d81aa96e3203dc03e04d1fd887e1fb1c3beb73e51a54bb21b5",
+  "new_llm_calls": 0,
+  "heuristics_updated_for_dataset_revision": "4dc24eec11ed300071cac158775a3154ff7d3ef9"
+}

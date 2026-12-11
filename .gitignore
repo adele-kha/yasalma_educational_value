@@ -10,3 +10,9 @@ hf_dataset/
 annotation/data/
 mapping/data/
 golden_crawlres_fineweb
+sampling/cache/
+crawlres_sample_10k/
+crawlres_sample_10k_exact/
+crawlres_sample_10k_tfidf/
+annotation/heuristic_pilot/data/
+annotation/sampling_classifier/data/

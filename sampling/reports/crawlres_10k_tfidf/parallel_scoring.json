@@ -1,0 +1,7 @@
+{
+  "code_sha256": "3aa9d7bed7dc5fdbfd738b4eb7931185a9dd5175383008624409e1d85da90d95",
+  "parent_code_sha256": "589c56b8f0822bd2726e408f042c3f0e4eea982b08655e97284607527b2445b3",
+  "model_sha256": "cf44775a3734fc8825e4f092ec4157f61726ad5be294e0f71e45954b3feaebfb",
+  "workers": 4,
+  "note": "Execution-only parallelization; identical model, preprocessing, batches, class mapping and entropy. Existing scores retained."
+}

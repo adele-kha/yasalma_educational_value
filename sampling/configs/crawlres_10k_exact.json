@@ -1,0 +1,22 @@
+{
+  "base_policy": "sampling/configs/crawlres_10k.json",
+  "cache_dir": "sampling/cache/crawlres_10k_exact",
+  "output_dir": "crawlres_sample_10k_exact",
+  "mapped_repo": "yasalma/mapped-crawlres-fineweb",
+  "mapped_revision": "202b08e58f0615f1c1db1acbd372ce2c56188f9a",
+  "metadata_revision": "20bddcdcd0b1e5286d2ccf0645ecc8c9d9da1c60",
+  "target_repo": "yasalma/crawl-res-llm-annotation-10k-subset",
+  "required_match_label": "exact_match",
+  "primary_text": "fineweb",
+  "high_rule_expansion": "definition_instruction",
+  "expanded_min_educational_hits": 2,
+  "pool_fallbacks": {"high_candidates": [], "none_candidates": [], "uncertain": []},
+  "random_control_enforce_caps": true,
+  "selection_near_duplicate_index_keys": 32,
+  "selection_near_duplicate_bucket_limit": 1024,
+  "audit_near_duplicate_index_keys": 64,
+  "audit_near_duplicate_bucket_limit": 2048,
+  "reserved_test_repo": "HuggingFaceFW/fineweb-2",
+  "reserved_test_revision": "af9c13333eb981300149d5ca60a8e9d659b276b9",
+  "reserved_test_file": "data/tat_Cyrl/test/000_00000.parquet"
+}

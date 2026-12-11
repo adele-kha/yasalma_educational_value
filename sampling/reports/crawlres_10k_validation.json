@@ -1,0 +1,24 @@
+{
+  "validated_rows": 10000,
+  "profiled_corpus_rows": 4265586,
+  "completed_shards": 50,
+  "pool_counts": {
+    "none_candidates": 4000,
+    "high_candidates": 4000,
+    "random_control": 1000,
+    "uncertain": 1000
+  },
+  "full_text_and_original_metadata_verified": 10000,
+  "golden_and_reserved_test_guard_passed": 10000,
+  "golden_ids_protected": 1557,
+  "maximum_domain_group_count": 1000,
+  "wikipedia_count": 1000,
+  "wikipedia_short": 140,
+  "stronger_near_duplicate_retrieval_pairs": [],
+  "sample_sha256": {
+    "sample.parquet": "b55686ad727014f6f7b0a4c8835d23416b5c40365189a9d37ba2f6c48fb580a7",
+    "sample.jsonl": "afc0337144b54803207919f04cc90982a0c776043004614d11699ec2d9eec5cd",
+    "sample.json": "f0b62b3df0b55b57364b547da72e0045c90cde9dbf39b8569e33c3887582c79c"
+  },
+  "note": "Literal leakage and near-duplicate audits are approximate; no semantic matching or model calls."
+}

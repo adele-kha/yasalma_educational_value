@@ -1,0 +1,460 @@
+{
+  "policy": {
+    "seed": 42,
+    "workers": 4,
+    "batch_size": 256,
+    "cache_dir": "sampling/cache/crawlres_10k",
+    "output_dir": "crawlres_sample_10k",
+    "pools": {
+      "high_candidates": 4000,
+      "none_candidates": 4000,
+      "uncertain": 1000,
+      "random_control": 1000
+    },
+    "domain_cap_fraction": 0.1,
+    "wikipedia_cap": 1000,
+    "wikipedia_short_fraction": 0.15,
+    "length_quantiles": [
+      0.33,
+      0.67
+    ],
+    "minimum_text_chars": 1,
+    "paragraph_min_chars": 40,
+    "paragraph_max_chars": 800,
+    "boilerplate_min_documents": 5,
+    "boilerplate_domain_fraction": 0.02,
+    "heavy_boilerplate_fraction": 0.55,
+    "high_max_link_density": 0.2,
+    "high_max_repetition": 0.25,
+    "high_min_substantial_paragraphs": 2,
+    "substantial_paragraph_chars": 120,
+    "high_min_sentences": 5,
+    "high_min_educational_hits": 2,
+    "high_min_general_hits": 4,
+    "none_min_commercial_hits": 2,
+    "none_min_administrative_hits": 2,
+    "none_min_navigation_hits": 3,
+    "none_max_prose_chars": 1800,
+    "none_max_unique_chars": 400,
+    "near_duplicate_jaccard": 0.9,
+    "near_duplicate_min_chars": 120,
+    "near_duplicate_sketch_size": 64,
+    "near_duplicate_index_keys": 8,
+    "near_duplicate_bucket_limit": 128,
+    "shingle_words": 5,
+    "golden_anchor_chars": 64,
+    "golden_anchor_count": 12,
+    "golden_final_anchor_chars": 32,
+    "golden_final_anchor_count": 48,
+    "golden_max_anchor_reference_frequency": 3,
+    "golden_min_anchor_hits": 3,
+    "golden_anchor_coverage": 0.25,
+    "reserve_existing_fineweb_test_guard": true,
+    "minimum_free_disk_gb": 3,
+    "candidate_buffer_per_stratum": 1500,
+    "stratum_source_weight": 1,
+    "stratum_length_weight": 1,
+    "stratum_rule_weight": 1,
+    "high_domains": [
+      "giylem.tatar",
+      "infourok.ru",
+      "educontest.net",
+      "nsportal.ru",
+      "multiurok.ru"
+    ],
+    "basic_domains": [
+      "tatarica.org"
+    ],
+    "exploratory_domains": [
+      "visit-tatarstan.com",
+      "tatarile.tatar",
+      "kpfu.ru"
+    ],
+    "none_candidate_domains": [
+      "belem.ru",
+      "darelfonyn.kpfu.ru",
+      "tatar-inform.tatar"
+    ],
+    "wiki_namespaces": [
+      "википедия",
+      "википедия бәхәсе",
+      "калып",
+      "калып бәхәсе",
+      "портал",
+      "портал бәхәсе",
+      "кулланучы",
+      "кулланучы бәхәсе",
+      "бәхәс",
+      "проект",
+      "проект бәхәсе",
+      "төркем",
+      "категория",
+      "файл",
+      "mediawiki",
+      "template",
+      "category",
+      "talk",
+      "user",
+      "user talk",
+      "wikipedia",
+      "wikipedia talk",
+      "help",
+      "ярдәм"
+    ],
+    "news_paths": [
+      "news",
+      "novosti",
+      "yanalyklar",
+      "yaalyklar",
+      "yanaliklar",
+      "announcements",
+      "events"
+    ],
+    "administrative_paths": [
+      "contact",
+      "contacts",
+      "about-us",
+      "login",
+      "register",
+      "registration",
+      "cart",
+      "catalog",
+      "catalogue",
+      "checkout",
+      "privacy",
+      "cookie",
+      "tag",
+      "tags",
+      "category",
+      "comment"
+    ],
+    "educational_terms": [
+      "нәрсә ул",
+      "дип атала",
+      "аңлата",
+      "аңлату",
+      "сәбәбе",
+      "мәсәлән",
+      "нәтиҗәдә",
+      "формула",
+      "теорема",
+      "билгеләмә",
+      "күнегү",
+      "бирем",
+      "тәҗрибә",
+      "мәсьәлә",
+      "чишелеш",
+      "сораулар",
+      "фәнни",
+      "атом",
+      "молекула",
+      "гасырда",
+      "исәплә",
+      "исбатла",
+      "определение",
+      "например",
+      "формула",
+      "упражнение",
+      "задача",
+      "решение",
+      "потому что",
+      "доказательство"
+    ],
+    "commercial_terms": [
+      "сатып ал",
+      "бәя",
+      "бәясе",
+      "заказ",
+      "ташлама",
+      "китерү",
+      "сум",
+      "руб",
+      "купить",
+      "цена",
+      "доставка",
+      "корзина",
+      "товар",
+      "product",
+      "price",
+      "buy",
+      "shipping"
+    ],
+    "administrative_terms": [
+      "котлыйбыз",
+      "туган көнең",
+      "юбилей",
+      "узачак",
+      "үткәреләчәк",
+      "башланачак",
+      "чакыра",
+      "теркәлү",
+      "телефон",
+      "адрес",
+      "эш вакыты",
+      "подписка",
+      "регистрация",
+      "контакты",
+      "поздравляем",
+      "состоится",
+      "приглашаем"
+    ],
+    "navigation_terms": [
+      "баш бит",
+      "сез монда",
+      "сайтка керү",
+      "алгы бит",
+      "барлык яңалыклар",
+      "соңгы яңалыклар",
+      "главная",
+      "следующая",
+      "предыдущая",
+      "войти",
+      "зарегистрироваться",
+      "cookie",
+      "privacy",
+      "меню"
+    ],
+    "suspicious_terms": [
+      "videochat",
+      "казино",
+      "casino",
+      "онлайн казино",
+      "порно",
+      "porn",
+      "xxx",
+      "ставки"
+    ],
+    "pool_fallbacks": {
+      "high_candidates": [
+        "uncertain"
+      ],
+      "none_candidates": [
+        "uncertain"
+      ],
+      "uncertain": [
+        "none_candidates",
+        "high_candidates"
+      ]
+    }
+  },
+  "crawl": {
+    "repo": "yasalma/crawl-res",
+    "revision": "dc8f0d22c2287e5f8214b26992d87a176aa454a4",
+    "files": [
+      {
+        "path": "data/000_00000.parquet",
+        "bytes": 29143097
+      },
+      {
+        "path": "data/000_00001.parquet",
+        "bytes": 27510754
+      },
+      {
+        "path": "data/000_00002.parquet",
+        "bytes": 30651618
+      },
+      {
+        "path": "data/000_00003.parquet",
+        "bytes": 28419619
+      },
+      {
+        "path": "data/000_00004.parquet",
+        "bytes": 28621416
+      },
+      {
+        "path": "data/000_00005.parquet",
+        "bytes": 27142570
+      },
+      {
+        "path": "data/000_00006.parquet",
+        "bytes": 20874643
+      },
+      {
+        "path": "data/000_00007.parquet",
+        "bytes": 20580659
+      },
+      {
+        "path": "data/000_00008.parquet",
+        "bytes": 20479241
+      },
+      {
+        "path": "data/000_00009.parquet",
+        "bytes": 20066296
+      },
+      {
+        "path": "data/000_00010.parquet",
+        "bytes": 21747721
+      },
+      {
+        "path": "data/000_00011.parquet",
+        "bytes": 23551229
+      },
+      {
+        "path": "data/000_00012.parquet",
+        "bytes": 22718525
+      },
+      {
+        "path": "data/000_00013.parquet",
+        "bytes": 22978001
+      },
+      {
+        "path": "data/000_00014.parquet",
+        "bytes": 23608718
+      },
+      {
+        "path": "data/000_00015.parquet",
+        "bytes": 23380690
+      },
+      {
+        "path": "data/000_00016.parquet",
+        "bytes": 20860313
+      },
+      {
+        "path": "data/000_00017.parquet",
+        "bytes": 22468401
+      },
+      {
+        "path": "data/000_00018.parquet",
+        "bytes": 22353098
+      },
+      {
+        "path": "data/000_00019.parquet",
+        "bytes": 24386689
+      },
+      {
+        "path": "data/000_00020.parquet",
+        "bytes": 18830913
+      },
+      {
+        "path": "data/000_00021.parquet",
+        "bytes": 19540322
+      },
+      {
+        "path": "data/000_00022.parquet",
+        "bytes": 17954493
+      },
+      {
+        "path": "data/000_00023.parquet",
+        "bytes": 18151864
+      },
+      {
+        "path": "data/000_00024.parquet",
+        "bytes": 182287217
+      },
+      {
+        "path": "data/000_00025.parquet",
+        "bytes": 274290957
+      },
+      {
+        "path": "data/000_00026.parquet",
+        "bytes": 191253607
+      },
+      {
+        "path": "data/000_00027.parquet",
+        "bytes": 189255609
+      },
+      {
+        "path": "data/000_00028.parquet",
+        "bytes": 328343617
+      },
+      {
+        "path": "data/000_00029.parquet",
+        "bytes": 439672593
+      },
+      {
+        "path": "data/000_00030.parquet",
+        "bytes": 172737246
+      },
+      {
+        "path": "data/000_00031.parquet",
+        "bytes": 323674586
+      },
+      {
+        "path": "data/000_00032.parquet",
+        "bytes": 339886821
+      },
+      {
+        "path": "data/000_00033.parquet",
+        "bytes": 190304325
+      },
+      {
+        "path": "data/000_00034.parquet",
+        "bytes": 134715608
+      },
+      {
+        "path": "data/000_00035.parquet",
+        "bytes": 39712142
+      },
+      {
+        "path": "data/000_00036.parquet",
+        "bytes": 38620563
+      },
+      {
+        "path": "data/000_00037.parquet",
+        "bytes": 39424805
+      },
+      {
+        "path": "data/000_00038.parquet",
+        "bytes": 3932157
+      },
+      {
+        "path": "data/000_00039.parquet",
+        "bytes": 4052655
+      },
+      {
+        "path": "data/000_00040.parquet",
+        "bytes": 4516421
+      },
+      {
+        "path": "data/000_00041.parquet",
+        "bytes": 4599861
+      },
+      {
+        "path": "data/000_00042.parquet",
+        "bytes": 4277152
+      },
+      {
+        "path": "data/000_00043.parquet",
+        "bytes": 4937120
+      },
+      {
+        "path": "data/000_00044.parquet",
+        "bytes": 4158759
+      },
+      {
+        "path": "data/000_00045.parquet",
+        "bytes": 3967332
+      },
+      {
+        "path": "data/000_00046.parquet",
+        "bytes": 39667249
+      },
+      {
+        "path": "data/000_00047.parquet",
+        "bytes": 37090241
+      },
+      {
+        "path": "data/000_00048.parquet",
+        "bytes": 7168981
+      },
+      {
+        "path": "data/000_00049.parquet",
+        "bytes": 7097262
+      }
+    ]
+  },
+  "input_sha256": {
+    "mapping/data/guard.json.zlib": "59143bec275ecb972e3748efb38d76efc61558289cfebc3438406bdbfc324179",
+    "mapping/data/exclusions.parquet": "eddd6b7501a748772865041098e2493996214251dc44f1d615911fa41396aaa3",
+    "mapping/data/reference_metadata.parquet": "5abb64a4fbc8ce18ce8f87347fce26849aabc9b35d0aa9811d66d7788fcbe59a",
+    "mapping/data/reference_candidate_audit.parquet": "2e89b03ebd2180d2c11ad6cbfeeda86772b51c3ae5d885f043a5157ffe1448a3",
+    "golden_crawlres_fineweb/golden.parquet": "d063471d725c160ac7431c9431943d2a44e24aff7eca4aba2aa30d40e5d12ace",
+    "golden_crawlres_fineweb/candidates.parquet": "42b25c8dc6c33d125dedf32c67b8af255cca0631af7e5af469470036811f27df",
+    "mapping/data/golden_wiki_identity.json": "521c29bf0fdd11e6c67832f7db2b55bf10b241f7c58815036fe855bfdea9c0d4"
+  },
+  "code_sha256": {
+    "sample_crawlres.py": "2806d906d8181f6fe1e9e42db5a4f845172efc59198676cc467ddc7df6c067af",
+    "crawlres_features.py": "d5120dd68402c414ebf08d4f07c4e360267e1f1fdd663fcac08f30021b33a0de",
+    "text_utils.py": "7809f94033ef4073d5692123f7fa7b7ab4190c3f44ee89e2a18849af84503ccf"
+  }
+}

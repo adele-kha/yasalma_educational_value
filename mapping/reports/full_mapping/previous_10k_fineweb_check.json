@@ -1,0 +1,39 @@
+{
+  "sample_rows": 10000,
+  "direct_matches": 5579,
+  "status_counts": {
+    "same_page": 5074,
+    "exact_match": 505,
+    "unresolved": 4421
+  },
+  "pools": {
+    "none_candidates": {
+      "same_page": 2271,
+      "exact_match": 197,
+      "unresolved": 1532
+    },
+    "high_candidates": {
+      "exact_match": 222,
+      "same_page": 2226,
+      "unresolved": 1552
+    },
+    "random_control": {
+      "unresolved": 783,
+      "same_page": 189,
+      "exact_match": 28
+    },
+    "uncertain": {
+      "unresolved": 554,
+      "exact_match": 58,
+      "same_page": 388
+    }
+  },
+  "same_page_below_085": 2832,
+  "source_sample_sha256": "b55686ad727014f6f7b0a4c8835d23416b5c40365189a9d37ba2f6c48fb580a7",
+  "fineweb_partitions": {
+    "removed": 1758275,
+    "retained": 161354,
+    "test": 1744
+  },
+  "limitation": "Unresolved means no exact normalized-text or same normalized-URL match in the pinned Tatar FineWeb index. Broader URL aliases and global near-text search were not performed; unresolved is not proof of absence."
+}

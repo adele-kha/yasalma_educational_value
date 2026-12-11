@@ -1,0 +1,285 @@
+{
+  "rounds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "rows": 500,
+  "unique_ids": 500,
+  "unique_texts": 500,
+  "groups": {
+    "high_original": {
+      "n": 100,
+      "labels": {
+        "None": 0,
+        "Minimal": 34,
+        "Basic": 26,
+        "Good": 36,
+        "Excellent": 2,
+        "Problematic Content": 2
+      },
+      "rates": {
+        "good_excellent": {
+          "count": 38,
+          "fraction": 0.38,
+          "wilson_95": [
+            0.29097599252478734,
+            0.47790244704488916
+          ]
+        },
+        "basic_or_higher": {
+          "count": 64,
+          "fraction": 0.64,
+          "wilson_95": [
+            0.5423540245160874,
+            0.7272877959859567
+          ]
+        },
+        "none": {
+          "count": 0,
+          "fraction": 0.0,
+          "wilson_95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ]
+        },
+        "none_minimal": {
+          "count": 34,
+          "fraction": 0.34,
+          "wilson_95": [
+            0.25461520797348164,
+            0.43722271145275377
+          ]
+        },
+        "problematic": {
+          "count": 2,
+          "fraction": 0.02,
+          "wilson_95": [
+            0.00550196755016235,
+            0.07001179072854388
+          ]
+        }
+      }
+    },
+    "high_expanded": {
+      "n": 100,
+      "labels": {
+        "None": 9,
+        "Minimal": 66,
+        "Basic": 12,
+        "Good": 7,
+        "Excellent": 0,
+        "Problematic Content": 6
+      },
+      "rates": {
+        "good_excellent": {
+          "count": 7,
+          "fraction": 0.07,
+          "wilson_95": [
+            0.03431926106727268,
+            0.137495147390735
+          ]
+        },
+        "basic_or_higher": {
+          "count": 19,
+          "fraction": 0.19,
+          "wilson_95": [
+            0.12514751509768735,
+            0.27778845379064376
+          ]
+        },
+        "none": {
+          "count": 9,
+          "fraction": 0.09,
+          "wilson_95": [
+            0.04807254000256516,
+            0.1622621285271631
+          ]
+        },
+        "none_minimal": {
+          "count": 75,
+          "fraction": 0.75,
+          "wilson_95": [
+            0.656955364519384,
+            0.8245478863771232
+          ]
+        },
+        "problematic": {
+          "count": 6,
+          "fraction": 0.06,
+          "wilson_95": [
+            0.027786123963188192,
+            0.1247681544589592
+          ]
+        }
+      }
+    },
+    "none": {
+      "n": 200,
+      "labels": {
+        "None": 119,
+        "Minimal": 66,
+        "Basic": 10,
+        "Good": 2,
+        "Excellent": 0,
+        "Problematic Content": 3
+      },
+      "rates": {
+        "good_excellent": {
+          "count": 2,
+          "fraction": 0.01,
+          "wilson_95": [
+            0.0027466581335444384,
+            0.0357217617161768
+          ]
+        },
+        "basic_or_higher": {
+          "count": 12,
+          "fraction": 0.06,
+          "wilson_95": [
+            0.03465219425433187,
+            0.1019316929576627
+          ]
+        },
+        "none": {
+          "count": 119,
+          "fraction": 0.595,
+          "wilson_95": [
+            0.525797100813387,
+            0.6606222871749323
+          ]
+        },
+        "none_minimal": {
+          "count": 185,
+          "fraction": 0.925,
+          "wilson_95": [
+            0.8799563897637055,
+            0.954025082815618
+          ]
+        },
+        "problematic": {
+          "count": 3,
+          "fraction": 0.015,
+          "wilson_95": [
+            0.00511423779325831,
+            0.04316572879269026
+          ]
+        }
+      }
+    },
+    "uncertain": {
+      "n": 50,
+      "labels": {
+        "None": 16,
+        "Minimal": 21,
+        "Basic": 6,
+        "Good": 3,
+        "Excellent": 0,
+        "Problematic Content": 4
+      },
+      "rates": {
+        "good_excellent": {
+          "count": 3,
+          "fraction": 0.06,
+          "wilson_95": [
+            0.02061497034897397,
+            0.16217091688838173
+          ]
+        },
+        "basic_or_higher": {
+          "count": 9,
+          "fraction": 0.18,
+          "wilson_95": [
+            0.09770192670234178,
+            0.30796053674300783
+          ]
+        },
+        "none": {
+          "count": 16,
+          "fraction": 0.32,
+          "wilson_95": [
+            0.20758216260656845,
+            0.45810297308144077
+          ]
+        },
+        "none_minimal": {
+          "count": 37,
+          "fraction": 0.74,
+          "wilson_95": [
+            0.6044684273515117,
+            0.8412847250644762
+          ]
+        },
+        "problematic": {
+          "count": 4,
+          "fraction": 0.08,
+          "wilson_95": [
+            0.03154951408859298,
+            0.18838246918342838
+          ]
+        }
+      }
+    },
+    "random_control": {
+      "n": 50,
+      "labels": {
+        "None": 20,
+        "Minimal": 22,
+        "Basic": 3,
+        "Good": 4,
+        "Excellent": 0,
+        "Problematic Content": 1
+      },
+      "rates": {
+        "good_excellent": {
+          "count": 4,
+          "fraction": 0.08,
+          "wilson_95": [
+            0.03154951408859298,
+            0.18838246918342838
+          ]
+        },
+        "basic_or_higher": {
+          "count": 7,
+          "fraction": 0.14,
+          "wilson_95": [
+            0.06950833427016294,
+            0.2618619371058554
+          ]
+        },
+        "none": {
+          "count": 20,
+          "fraction": 0.4,
+          "wilson_95": [
+            0.27608389730256544,
+            0.5381856225241064
+          ]
+        },
+        "none_minimal": {
+          "count": 42,
+          "fraction": 0.84,
+          "wilson_95": [
+            0.7148578393696501,
+            0.916625793219666
+          ]
+        },
+        "problematic": {
+          "count": 1,
+          "fraction": 0.02,
+          "wilson_95": [
+            0.003539259271646236,
+            0.10495443589637815
+          ]
+        }
+      }
+    }
+  },
+  "weighted_high_rates": {
+    "good_excellent": 0.14455500000000002,
+    "basic_or_higher": 0.298225
+  },
+  "model": "Qwen/Qwen3.8-27B",
+  "human_ground_truth": false
+}

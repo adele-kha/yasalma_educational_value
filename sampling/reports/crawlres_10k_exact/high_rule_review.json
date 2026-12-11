@@ -1,0 +1,1532 @@
+{
+  "eligible": 140617,
+  "blockers": {
+    "no_source_or_four_keyword_gate": 139146,
+    "below_length_floor": 46340,
+    "insufficient_paragraphs_or_sentences": 20329,
+    "none_signal_conflict": 6521,
+    "suspect_or_language": 86,
+    "excessive_links": 8,
+    "excessive_repetition": 1
+  },
+  "single_blockers": {
+    "no_source_or_four_keyword_gate": 89159,
+    "below_length_floor": 158,
+    "insufficient_paragraphs_or_sentences": 5,
+    "suspect_or_language": 2,
+    "none_signal_conflict": 96
+  },
+  "variants": [
+    {
+      "variant": {
+        "name": "baseline",
+        "general": 4
+      },
+      "pools": {
+        "uncertain": 133227,
+        "none_candidates": 6421,
+        "high_candidates": 969
+      },
+      "high_upper_bound_after_domain_caps": 969,
+      "top_high_sites": [
+        [
+          "azatliq.org",
+          173
+        ],
+        [
+          "kazanutlary.ru",
+          127
+        ],
+        [
+          "wikipedia.org",
+          122
+        ],
+        [
+          "kpfu.ru",
+          119
+        ],
+        [
+          "giylem.tatar",
+          93
+        ],
+        [
+          "intertat.tatar",
+          87
+        ],
+        [
+          "kiziltan.ru",
+          32
+        ],
+        [
+          "educontest.net",
+          27
+        ],
+        [
+          "infourok.ru",
+          24
+        ],
+        [
+          "madanizhomga.ru",
+          13
+        ],
+        [
+          "lilihayrullina.ucoz.ru",
+          11
+        ],
+        [
+          "dumrt.ru",
+          7
+        ]
+      ],
+      "human_calibration": {
+        "golden_plain": {
+          "selected": 523,
+          "labels": {
+            "Basic": 432,
+            "Minimal": 39,
+            "Good": 33,
+            "Excellent": 10,
+            "Problematic Content": 4,
+            "None": 4,
+            "disagreement": 1
+          },
+          "basic_or_higher": 475,
+          "good_excellent": 43,
+          "basic_or_higher_percent": 90.99616858237547,
+          "good_excellent_percent": 8.237547892720306
+        },
+        "golden_exact_markdown": {
+          "selected": 25,
+          "labels": {
+            "Basic": 16,
+            "Good": 5,
+            "Minimal": 3,
+            "None": 1
+          },
+          "basic_or_higher": 21,
+          "good_excellent": 5,
+          "basic_or_higher_percent": 84.0,
+          "good_excellent_percent": 20.0
+        }
+      }
+    },
+    {
+      "variant": {
+        "name": "general_3",
+        "general": 3
+      },
+      "pools": {
+        "uncertain": 132237,
+        "none_candidates": 6297,
+        "high_candidates": 2083
+      },
+      "high_upper_bound_after_domain_caps": 2083,
+      "top_high_sites": [
+        [
+          "azatliq.org",
+          514
+        ],
+        [
+          "kazanutlary.ru",
+          241
+        ],
+        [
+          "intertat.tatar",
+          221
+        ],
+        [
+          "kpfu.ru",
+          136
+        ],
+        [
+          "wikipedia.org",
+          122
+        ],
+        [
+          "kiziltan.ru",
+          110
+        ],
+        [
+          "giylem.tatar",
+          93
+        ],
+        [
+          "omet-rb.com",
+          32
+        ],
+        [
+          "madanizhomga.ru",
+          31
+        ],
+        [
+          "dumrt.ru",
+          27
+        ],
+        [
+          "educontest.net",
+          27
+        ],
+        [
+          "infourok.ru",
+          24
+        ]
+      ],
+      "human_calibration": {
+        "golden_plain": {
+          "selected": 540,
+          "labels": {
+            "Basic": 433,
+            "Minimal": 52,
+            "Good": 33,
+            "Excellent": 10,
+            "None": 7,
+            "Problematic Content": 4,
+            "disagreement": 1
+          },
+          "basic_or_higher": 476,
+          "good_excellent": 43,
+          "basic_or_higher_percent": 88.31168831168831,
+          "good_excellent_percent": 7.977736549165121
+        },
+        "golden_exact_markdown": {
+          "selected": 25,
+          "labels": {
+            "Basic": 16,
+            "Good": 5,
+            "Minimal": 3,
+            "None": 1
+          },
+          "basic_or_higher": 21,
+          "good_excellent": 5,
+          "basic_or_higher_percent": 84.0,
+          "good_excellent_percent": 20.0
+        }
+      }
+    },
+    {
+      "variant": {
+        "name": "general_2",
+        "general": 2
+      },
+      "pools": {
+        "uncertain": 128881,
+        "high_candidates": 5743,
+        "none_candidates": 5993
+      },
+      "high_upper_bound_after_domain_caps": 5166,
+      "top_high_sites": [
+        [
+          "azatliq.org",
+          1577
+        ],
+        [
+          "intertat.tatar",
+          493
+        ],
+        [
+          "kiziltan.ru",
+          393
+        ],
+        [
+          "kazanutlary.ru",
+          393
+        ],
+        [
+          "kpfu.ru",
+          220
+        ],
+        [
+          "tatar-inform.tatar",
+          135
+        ],
+        [
+          "wikipedia.org",
+          122
+        ],
+        [
+          "dumrt.ru",
+          117
+        ],
+        [
+          "omet-rb.com",
+          101
+        ],
+        [
+          "tatar-congress.org",
+          95
+        ],
+        [
+          "giylem.tatar",
+          93
+        ],
+        [
+          "madanizhomga.ru",
+          69
+        ]
+      ],
+      "human_calibration": {
+        "golden_plain": {
+          "selected": 593,
+          "labels": {
+            "Basic": 438,
+            "Minimal": 71,
+            "None": 31,
+            "Good": 34,
+            "Excellent": 13,
+            "Problematic Content": 5,
+            "disagreement": 1
+          },
+          "basic_or_higher": 485,
+          "good_excellent": 47,
+          "basic_or_higher_percent": 81.92567567567568,
+          "good_excellent_percent": 7.9391891891891895
+        },
+        "golden_exact_markdown": {
+          "selected": 31,
+          "labels": {
+            "Basic": 16,
+            "Good": 5,
+            "None": 5,
+            "Minimal": 5
+          },
+          "basic_or_higher": 21,
+          "good_excellent": 5,
+          "basic_or_higher_percent": 67.74193548387096,
+          "good_excellent_percent": 16.129032258064516
+        }
+      }
+    },
+    {
+      "variant": {
+        "name": "general_2_strong_marker",
+        "general": 2,
+        "marker": true
+      },
+      "pools": {
+        "uncertain": 130300,
+        "high_candidates": 4324,
+        "none_candidates": 5993
+      },
+      "high_upper_bound_after_domain_caps": 4068,
+      "top_high_sites": [
+        [
+          "azatliq.org",
+          1256
+        ],
+        [
+          "intertat.tatar",
+          397
+        ],
+        [
+          "kazanutlary.ru",
+          313
+        ],
+        [
+          "kiziltan.ru",
+          296
+        ],
+        [
+          "kpfu.ru",
+          159
+        ],
+        [
+          "dumrt.ru",
+          98
+        ],
+        [
+          "tatar-inform.tatar",
+          92
+        ],
+        [
+          "tatar-congress.org",
+          76
+        ],
+        [
+          "omet-rb.com",
+          75
+        ],
+        [
+          "okt-tuganyak.ru",
+          56
+        ],
+        [
+          "madanizhomga.ru",
+          49
+        ],
+        [
+          "vatantat.ru",
+          43
+        ]
+      ],
+      "human_calibration": {
+        "golden_plain": {
+          "selected": 178,
+          "labels": {
+            "Basic": 94,
+            "None": 21,
+            "Good": 16,
+            "Minimal": 37,
+            "Excellent": 10
+          },
+          "basic_or_higher": 120,
+          "good_excellent": 26,
+          "basic_or_higher_percent": 67.41573033707866,
+          "good_excellent_percent": 14.606741573033707
+        },
+        "golden_exact_markdown": {
+          "selected": 10,
+          "labels": {
+            "Good": 3,
+            "Minimal": 2,
+            "Basic": 4,
+            "None": 1
+          },
+          "basic_or_higher": 7,
+          "good_excellent": 3,
+          "basic_or_higher_percent": 70.0,
+          "good_excellent_percent": 30.0
+        }
+      }
+    },
+    {
+      "variant": {
+        "name": "prefix_4",
+        "general": 4,
+        "prefix": true
+      },
+      "pools": {
+        "uncertain": 131831,
+        "none_candidates": 6230,
+        "high_candidates": 2556
+      },
+      "high_upper_bound_after_domain_caps": 2556,
+      "top_high_sites": [
+        [
+          "azatliq.org",
+          536
+        ],
+        [
+          "kpfu.ru",
+          294
+        ],
+        [
+          "kazanutlary.ru",
+          274
+        ],
+        [
+          "intertat.tatar",
+          253
+        ],
+        [
+          "kiziltan.ru",
+          122
+        ],
+        [
+          "wikipedia.org",
+          122
+        ],
+        [
+          "giylem.tatar",
+          93
+        ],
+        [
+          "dumrt.ru",
+          43
+        ],
+        [
+          "omet-rb.com",
+          43
+        ],
+        [
+          "madanizhomga.ru",
+          33
+        ],
+        [
+          "educontest.net",
+          27
+        ],
+        [
+          "tatar-inform.tatar",
+          26
+        ]
+      ],
+      "human_calibration": {
+        "golden_plain": {
+          "selected": 549,
+          "labels": {
+            "Basic": 435,
+            "Minimal": 55,
+            "Good": 33,
+            "Excellent": 11,
+            "None": 10,
+            "Problematic Content": 4,
+            "disagreement": 1
+          },
+          "basic_or_higher": 479,
+          "good_excellent": 44,
+          "basic_or_higher_percent": 87.4087591240876,
+          "good_excellent_percent": 8.02919708029197
+        },
+        "golden_exact_markdown": {
+          "selected": 29,
+          "labels": {
+            "Basic": 16,
+            "Good": 5,
+            "None": 3,
+            "Minimal": 5
+          },
+          "basic_or_higher": 21,
+          "good_excellent": 5,
+          "basic_or_higher_percent": 72.41379310344827,
+          "good_excellent_percent": 17.24137931034483
+        }
+      }
+    },
+    {
+      "variant": {
+        "name": "prefix_3",
+        "general": 3,
+        "prefix": true
+      },
+      "pools": {
+        "uncertain": 129146,
+        "none_candidates": 5986,
+        "high_candidates": 5485
+      },
+      "high_upper_bound_after_domain_caps": 5142,
+      "top_high_sites": [
+        [
+          "azatliq.org",
+          1343
+        ],
+        [
+          "intertat.tatar",
+          441
+        ],
+        [
+          "kazanutlary.ru",
+          393
+        ],
+        [
+          "kpfu.ru",
+          347
+        ],
+        [
+          "kiziltan.ru",
+          343
+        ],
+        [
+          "dumrt.ru",
+          140
+        ],
+        [
+          "wikipedia.org",
+          122
+        ],
+        [
+          "tatar-inform.tatar",
+          105
+        ],
+        [
+          "tatar-congress.org",
+          99
+        ],
+        [
+          "giylem.tatar",
+          93
+        ],
+        [
+          "omet-rb.com",
+          84
+        ],
+        [
+          "vatantat.ru",
+          71
+        ]
+      ],
+      "human_calibration": {
+        "golden_plain": {
+          "selected": 596,
+          "labels": {
+            "Basic": 441,
+            "Minimal": 71,
+            "Good": 35,
+            "Excellent": 14,
+            "None": 29,
+            "Problematic Content": 5,
+            "disagreement": 1
+          },
+          "basic_or_higher": 490,
+          "good_excellent": 49,
+          "basic_or_higher_percent": 82.3529411764706,
+          "good_excellent_percent": 8.235294117647058
+        },
+        "golden_exact_markdown": {
+          "selected": 34,
+          "labels": {
+            "Basic": 16,
+            "Good": 5,
+            "None": 8,
+            "Minimal": 5
+          },
+          "basic_or_higher": 21,
+          "good_excellent": 5,
+          "basic_or_higher_percent": 61.76470588235294,
+          "good_excellent_percent": 14.705882352941176
+        }
+      }
+    },
+    {
+      "variant": {
+        "name": "prefix_2",
+        "general": 2,
+        "prefix": true
+      },
+      "pools": {
+        "uncertain": 121269,
+        "high_candidates": 13817,
+        "none_candidates": 5531
+      },
+      "high_upper_bound_after_domain_caps": 11390,
+      "top_high_sites": [
+        [
+          "azatliq.org",
+          3427
+        ],
+        [
+          "kiziltan.ru",
+          939
+        ],
+        [
+          "intertat.tatar",
+          757
+        ],
+        [
+          "kazanutlary.ru",
+          541
+        ],
+        [
+          "dumrt.ru",
+          503
+        ],
+        [
+          "kpfu.ru",
+          489
+        ],
+        [
+          "tatar-inform.tatar",
+          434
+        ],
+        [
+          "tatar-congress.org",
+          383
+        ],
+        [
+          "omet-rb.com",
+          233
+        ],
+        [
+          "vatantat.ru",
+          220
+        ],
+        [
+          "okt-tuganyak.ru",
+          181
+        ],
+        [
+          "kzn.ru",
+          140
+        ]
+      ],
+      "human_calibration": {
+        "golden_plain": {
+          "selected": 697,
+          "labels": {
+            "None": 90,
+            "Basic": 449,
+            "Minimal": 97,
+            "Good": 39,
+            "Excellent": 15,
+            "Problematic Content": 6,
+            "disagreement": 1
+          },
+          "basic_or_higher": 503,
+          "good_excellent": 54,
+          "basic_or_higher_percent": 72.27011494252874,
+          "good_excellent_percent": 7.758620689655173
+        },
+        "golden_exact_markdown": {
+          "selected": 42,
+          "labels": {
+            "Basic": 16,
+            "Good": 6,
+            "None": 14,
+            "Minimal": 6
+          },
+          "basic_or_higher": 22,
+          "good_excellent": 6,
+          "basic_or_higher_percent": 52.38095238095238,
+          "good_excellent_percent": 14.285714285714286
+        }
+      }
+    },
+    {
+      "variant": {
+        "name": "prefix_2_strong_marker",
+        "general": 2,
+        "prefix": true,
+        "marker": true
+      },
+      "pools": {
+        "uncertain": 122073,
+        "high_candidates": 13013,
+        "none_candidates": 5531
+      },
+      "high_upper_bound_after_domain_caps": 10762,
+      "top_high_sites": [
+        [
+          "azatliq.org",
+          3251
+        ],
+        [
+          "kiziltan.ru",
+          893
+        ],
+        [
+          "intertat.tatar",
+          719
+        ],
+        [
+          "kazanutlary.ru",
+          522
+        ],
+        [
+          "dumrt.ru",
+          495
+        ],
+        [
+          "kpfu.ru",
+          462
+        ],
+        [
+          "tatar-inform.tatar",
+          408
+        ],
+        [
+          "tatar-congress.org",
+          368
+        ],
+        [
+          "omet-rb.com",
+          215
+        ],
+        [
+          "vatantat.ru",
+          209
+        ],
+        [
+          "okt-tuganyak.ru",
+          177
+        ],
+        [
+          "kzn.ru",
+          136
+        ]
+      ],
+      "human_calibration": {
+        "golden_plain": {
+          "selected": 387,
+          "labels": {
+            "None": 84,
+            "Basic": 189,
+            "Minimal": 68,
+            "Good": 29,
+            "Excellent": 14,
+            "Problematic Content": 3
+          },
+          "basic_or_higher": 232,
+          "good_excellent": 43,
+          "basic_or_higher_percent": 59.94832041343669,
+          "good_excellent_percent": 11.11111111111111
+        },
+        "golden_exact_markdown": {
+          "selected": 28,
+          "labels": {
+            "Good": 4,
+            "None": 13,
+            "Basic": 8,
+            "Minimal": 3
+          },
+          "basic_or_higher": 12,
+          "good_excellent": 4,
+          "basic_or_higher_percent": 42.857142857142854,
+          "good_excellent_percent": 14.285714285714286
+        }
+      }
+    },
+    {
+      "variant": {
+        "name": "prefix_2_strong_marker_no_news_path",
+        "general": 2,
+        "prefix": true,
+        "marker": true,
+        "no_news": true
+      },
+      "pools": {
+        "uncertain": 127010,
+        "none_candidates": 5531,
+        "high_candidates": 8076
+      },
+      "high_upper_bound_after_domain_caps": 5825,
+      "top_high_sites": [
+        [
+          "azatliq.org",
+          3251
+        ],
+        [
+          "kiziltan.ru",
+          886
+        ],
+        [
+          "kazanutlary.ru",
+          517
+        ],
+        [
+          "kpfu.ru",
+          462
+        ],
+        [
+          "omet-rb.com",
+          208
+        ],
+        [
+          "okt-tuganyak.ru",
+          177
+        ],
+        [
+          "tatar-islam.com",
+          123
+        ],
+        [
+          "metshin.ru",
+          115
+        ],
+        [
+          "yanarysh.ru",
+          99
+        ],
+        [
+          "sptatar.com",
+          68
+        ],
+        [
+          "tatar-today.ru",
+          62
+        ],
+        [
+          "dumrt.ru",
+          60
+        ]
+      ],
+      "human_calibration": {
+        "golden_plain": {
+          "selected": 340,
+          "labels": {
+            "None": 62,
+            "Basic": 187,
+            "Minimal": 52,
+            "Good": 26,
+            "Excellent": 11,
+            "Problematic Content": 2
+          },
+          "basic_or_higher": 224,
+          "good_excellent": 37,
+          "basic_or_higher_percent": 65.88235294117646,
+          "good_excellent_percent": 10.882352941176471
+        },
+        "golden_exact_markdown": {
+          "selected": 22,
+          "labels": {
+            "Good": 4,
+            "None": 8,
+            "Basic": 8,
+            "Minimal": 2
+          },
+          "basic_or_higher": 12,
+          "good_excellent": 4,
+          "basic_or_higher_percent": 54.54545454545455,
+          "good_excellent_percent": 18.181818181818183
+        }
+      }
+    },
+    {
+      "variant": {
+        "name": "university_subdomains",
+        "general": 4,
+        "subdomains": true
+      },
+      "pools": {
+        "uncertain": 133126,
+        "none_candidates": 6421,
+        "high_candidates": 1070
+      },
+      "high_upper_bound_after_domain_caps": 1070,
+      "top_high_sites": [
+        [
+          "kpfu.ru",
+          220
+        ],
+        [
+          "azatliq.org",
+          173
+        ],
+        [
+          "kazanutlary.ru",
+          127
+        ],
+        [
+          "wikipedia.org",
+          122
+        ],
+        [
+          "giylem.tatar",
+          93
+        ],
+        [
+          "intertat.tatar",
+          87
+        ],
+        [
+          "kiziltan.ru",
+          32
+        ],
+        [
+          "educontest.net",
+          27
+        ],
+        [
+          "infourok.ru",
+          24
+        ],
+        [
+          "madanizhomga.ru",
+          13
+        ],
+        [
+          "lilihayrullina.ucoz.ru",
+          11
+        ],
+        [
+          "dumrt.ru",
+          7
+        ]
+      ],
+      "human_calibration": {
+        "golden_plain": {
+          "selected": 537,
+          "labels": {
+            "Basic": 433,
+            "Minimal": 43,
+            "Good": 33,
+            "Excellent": 10,
+            "None": 13,
+            "Problematic Content": 4,
+            "disagreement": 1
+          },
+          "basic_or_higher": 476,
+          "good_excellent": 43,
+          "basic_or_higher_percent": 88.80597014925372,
+          "good_excellent_percent": 8.022388059701493
+        },
+        "golden_exact_markdown": {
+          "selected": 29,
+          "labels": {
+            "Basic": 16,
+            "Good": 5,
+            "None": 4,
+            "Minimal": 4
+          },
+          "basic_or_higher": 21,
+          "good_excellent": 5,
+          "basic_or_higher_percent": 72.41379310344827,
+          "good_excellent_percent": 17.24137931034483
+        }
+      }
+    },
+    {
+      "variant": {
+        "name": "trusted_short_explanations",
+        "general": 4,
+        "trusted_short": true
+      },
+      "pools": {
+        "uncertain": 133078,
+        "none_candidates": 6421,
+        "high_candidates": 1118
+      },
+      "high_upper_bound_after_domain_caps": 1118,
+      "top_high_sites": [
+        [
+          "giylem.tatar",
+          232
+        ],
+        [
+          "azatliq.org",
+          173
+        ],
+        [
+          "kazanutlary.ru",
+          127
+        ],
+        [
+          "wikipedia.org",
+          122
+        ],
+        [
+          "kpfu.ru",
+          119
+        ],
+        [
+          "intertat.tatar",
+          87
+        ],
+        [
+          "infourok.ru",
+          32
+        ],
+        [
+          "kiziltan.ru",
+          32
+        ],
+        [
+          "educontest.net",
+          29
+        ],
+        [
+          "madanizhomga.ru",
+          13
+        ],
+        [
+          "lilihayrullina.ucoz.ru",
+          11
+        ],
+        [
+          "dumrt.ru",
+          7
+        ]
+      ],
+      "human_calibration": {
+        "golden_plain": {
+          "selected": 527,
+          "labels": {
+            "Basic": 433,
+            "Minimal": 41,
+            "Good": 33,
+            "Excellent": 10,
+            "None": 5,
+            "Problematic Content": 4,
+            "disagreement": 1
+          },
+          "basic_or_higher": 476,
+          "good_excellent": 43,
+          "basic_or_higher_percent": 90.49429657794677,
+          "good_excellent_percent": 8.17490494296578
+        },
+        "golden_exact_markdown": {
+          "selected": 26,
+          "labels": {
+            "Basic": 17,
+            "Good": 5,
+            "Minimal": 3,
+            "None": 1
+          },
+          "basic_or_higher": 22,
+          "good_excellent": 5,
+          "basic_or_higher_percent": 84.61538461538461,
+          "good_excellent_percent": 19.23076923076923
+        }
+      }
+    },
+    {
+      "variant": {
+        "name": "prefix_2_marker_trusted_short",
+        "general": 2,
+        "prefix": true,
+        "marker": true,
+        "trusted_short": true
+      },
+      "pools": {
+        "uncertain": 121848,
+        "high_candidates": 13238,
+        "none_candidates": 5531
+      },
+      "high_upper_bound_after_domain_caps": 10987,
+      "top_high_sites": [
+        [
+          "azatliq.org",
+          3251
+        ],
+        [
+          "kiziltan.ru",
+          893
+        ],
+        [
+          "intertat.tatar",
+          719
+        ],
+        [
+          "kazanutlary.ru",
+          522
+        ],
+        [
+          "dumrt.ru",
+          495
+        ],
+        [
+          "kpfu.ru",
+          462
+        ],
+        [
+          "tatar-inform.tatar",
+          408
+        ],
+        [
+          "tatar-congress.org",
+          368
+        ],
+        [
+          "giylem.tatar",
+          232
+        ],
+        [
+          "omet-rb.com",
+          215
+        ],
+        [
+          "vatantat.ru",
+          209
+        ],
+        [
+          "okt-tuganyak.ru",
+          177
+        ]
+      ],
+      "human_calibration": {
+        "golden_plain": {
+          "selected": 415,
+          "labels": {
+            "None": 86,
+            "Basic": 200,
+            "Minimal": 79,
+            "Good": 31,
+            "Excellent": 15,
+            "Problematic Content": 3,
+            "disagreement": 1
+          },
+          "basic_or_higher": 246,
+          "good_excellent": 46,
+          "basic_or_higher_percent": 59.42028985507246,
+          "good_excellent_percent": 11.11111111111111
+        },
+        "golden_exact_markdown": {
+          "selected": 35,
+          "labels": {
+            "Good": 4,
+            "None": 13,
+            "Basic": 12,
+            "Minimal": 6
+          },
+          "basic_or_higher": 16,
+          "good_excellent": 4,
+          "basic_or_higher_percent": 45.714285714285715,
+          "good_excellent_percent": 11.428571428571429
+        }
+      }
+    },
+    {
+      "variant": {
+        "name": "baseline_plus_general2_marker",
+        "general": 2,
+        "marker": true,
+        "baseline_union": true
+      },
+      "pools": {
+        "uncertain": 130031,
+        "high_candidates": 4593,
+        "none_candidates": 5993
+      },
+      "high_upper_bound_after_domain_caps": 4332,
+      "top_high_sites": [
+        [
+          "azatliq.org",
+          1261
+        ],
+        [
+          "intertat.tatar",
+          400
+        ],
+        [
+          "kazanutlary.ru",
+          317
+        ],
+        [
+          "kiziltan.ru",
+          296
+        ],
+        [
+          "kpfu.ru",
+          188
+        ],
+        [
+          "wikipedia.org",
+          122
+        ],
+        [
+          "dumrt.ru",
+          98
+        ],
+        [
+          "giylem.tatar",
+          93
+        ],
+        [
+          "tatar-inform.tatar",
+          92
+        ],
+        [
+          "tatar-congress.org",
+          76
+        ],
+        [
+          "omet-rb.com",
+          75
+        ],
+        [
+          "okt-tuganyak.ru",
+          56
+        ]
+      ],
+      "human_calibration": {
+        "golden_plain": {
+          "selected": 581,
+          "labels": {
+            "Basic": 438,
+            "Minimal": 69,
+            "None": 23,
+            "Good": 34,
+            "Excellent": 12,
+            "Problematic Content": 4,
+            "disagreement": 1
+          },
+          "basic_or_higher": 484,
+          "good_excellent": 46,
+          "basic_or_higher_percent": 83.44827586206897,
+          "good_excellent_percent": 7.931034482758621
+        },
+        "golden_exact_markdown": {
+          "selected": 27,
+          "labels": {
+            "Basic": 16,
+            "Good": 5,
+            "Minimal": 5,
+            "None": 1
+          },
+          "basic_or_higher": 21,
+          "good_excellent": 5,
+          "basic_or_higher_percent": 77.77777777777777,
+          "good_excellent_percent": 18.51851851851852
+        }
+      }
+    },
+    {
+      "variant": {
+        "name": "baseline_plus_prefix3_precise",
+        "general": 3,
+        "prefix": true,
+        "precise": true,
+        "baseline_union": true
+      },
+      "pools": {
+        "uncertain": 131665,
+        "none_candidates": 5986,
+        "high_candidates": 2966
+      },
+      "high_upper_bound_after_domain_caps": 2966,
+      "top_high_sites": [
+        [
+          "azatliq.org",
+          626
+        ],
+        [
+          "intertat.tatar",
+          249
+        ],
+        [
+          "kazanutlary.ru",
+          245
+        ],
+        [
+          "kiziltan.ru",
+          195
+        ],
+        [
+          "kpfu.ru",
+          185
+        ],
+        [
+          "wikipedia.org",
+          122
+        ],
+        [
+          "giylem.tatar",
+          93
+        ],
+        [
+          "omet-rb.com",
+          55
+        ],
+        [
+          "tatar-inform.tatar",
+          50
+        ],
+        [
+          "madanizhomga.ru",
+          40
+        ],
+        [
+          "dumrt.ru",
+          35
+        ],
+        [
+          "okt-tuganyak.ru",
+          33
+        ]
+      ],
+      "human_calibration": {
+        "golden_plain": {
+          "selected": 561,
+          "labels": {
+            "Basic": 436,
+            "Minimal": 54,
+            "Good": 35,
+            "Excellent": 13,
+            "None": 18,
+            "Problematic Content": 4,
+            "disagreement": 1
+          },
+          "basic_or_higher": 484,
+          "good_excellent": 48,
+          "basic_or_higher_percent": 86.42857142857143,
+          "good_excellent_percent": 8.571428571428571
+        },
+        "golden_exact_markdown": {
+          "selected": 29,
+          "labels": {
+            "Basic": 16,
+            "Good": 5,
+            "None": 5,
+            "Minimal": 3
+          },
+          "basic_or_higher": 21,
+          "good_excellent": 5,
+          "basic_or_higher_percent": 72.41379310344827,
+          "good_excellent_percent": 17.24137931034483
+        }
+      }
+    },
+    {
+      "variant": {
+        "name": "baseline_plus_prefix2_precise",
+        "general": 2,
+        "prefix": true,
+        "precise": true,
+        "baseline_union": true
+      },
+      "pools": {
+        "uncertain": 129964,
+        "none_candidates": 5531,
+        "high_candidates": 5122
+      },
+      "high_upper_bound_after_domain_caps": 5007,
+      "top_high_sites": [
+        [
+          "azatliq.org",
+          1115
+        ],
+        [
+          "kiziltan.ru",
+          351
+        ],
+        [
+          "intertat.tatar",
+          327
+        ],
+        [
+          "kazanutlary.ru",
+          289
+        ],
+        [
+          "kpfu.ru",
+          217
+        ],
+        [
+          "tatar-inform.tatar",
+          131
+        ],
+        [
+          "wikipedia.org",
+          122
+        ],
+        [
+          "giylem.tatar",
+          93
+        ],
+        [
+          "omet-rb.com",
+          90
+        ],
+        [
+          "dumrt.ru",
+          74
+        ],
+        [
+          "vatantat.ru",
+          71
+        ],
+        [
+          "tatar-congress.org",
+          67
+        ]
+      ],
+      "human_calibration": {
+        "golden_plain": {
+          "selected": 589,
+          "labels": {
+            "Basic": 439,
+            "Minimal": 58,
+            "None": 37,
+            "Good": 36,
+            "Excellent": 13,
+            "Problematic Content": 5,
+            "disagreement": 1
+          },
+          "basic_or_higher": 488,
+          "good_excellent": 49,
+          "basic_or_higher_percent": 82.99319727891157,
+          "good_excellent_percent": 8.333333333333334
+        },
+        "golden_exact_markdown": {
+          "selected": 31,
+          "labels": {
+            "Basic": 16,
+            "Good": 5,
+            "None": 6,
+            "Minimal": 4
+          },
+          "basic_or_higher": 21,
+          "good_excellent": 5,
+          "basic_or_higher_percent": 67.74193548387096,
+          "good_excellent_percent": 16.129032258064516
+        }
+      }
+    },
+    {
+      "variant": {
+        "name": "baseline_plus_prefix2_precise_no_news",
+        "general": 2,
+        "prefix": true,
+        "precise": true,
+        "baseline_union": true,
+        "no_news": true
+      },
+      "pools": {
+        "uncertain": 131570,
+        "none_candidates": 5531,
+        "high_candidates": 3516
+      },
+      "high_upper_bound_after_domain_caps": 3401,
+      "top_high_sites": [
+        [
+          "azatliq.org",
+          1115
+        ],
+        [
+          "kiziltan.ru",
+          350
+        ],
+        [
+          "kazanutlary.ru",
+          288
+        ],
+        [
+          "kpfu.ru",
+          217
+        ],
+        [
+          "wikipedia.org",
+          122
+        ],
+        [
+          "giylem.tatar",
+          93
+        ],
+        [
+          "intertat.tatar",
+          88
+        ],
+        [
+          "omet-rb.com",
+          86
+        ],
+        [
+          "okt-tuganyak.ru",
+          59
+        ],
+        [
+          "metshin.ru",
+          46
+        ],
+        [
+          "yanarysh.ru",
+          40
+        ],
+        [
+          "educontest.net",
+          27
+        ]
+      ],
+      "human_calibration": {
+        "golden_plain": {
+          "selected": 568,
+          "labels": {
+            "Basic": 438,
+            "Minimal": 54,
+            "None": 26,
+            "Good": 34,
+            "Excellent": 11,
+            "Problematic Content": 4,
+            "disagreement": 1
+          },
+          "basic_or_higher": 483,
+          "good_excellent": 45,
+          "basic_or_higher_percent": 85.18518518518519,
+          "good_excellent_percent": 7.936507936507937
+        },
+        "golden_exact_markdown": {
+          "selected": 28,
+          "labels": {
+            "Basic": 16,
+            "Good": 5,
+            "None": 3,
+            "Minimal": 4
+          },
+          "basic_or_higher": 21,
+          "good_excellent": 5,
+          "basic_or_higher_percent": 75.0,
+          "good_excellent_percent": 17.857142857142858
+        }
+      }
+    }
+  ],
+  "method": "Automated aggregate diagnostics only; no records sampled, no LLM calls, no Hub modifications. Golden calibration is exploratory, not held-out validation."
+}

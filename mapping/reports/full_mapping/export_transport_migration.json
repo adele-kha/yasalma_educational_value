@@ -1,0 +1,8 @@
+{
+  "at_utc": "2026-11-19T00:32:18.792827+00:00",
+  "old_exporter_sha256": "fce5a664927716f430877fc2efbeff3bbb44543effd91c3d5db8140518165754",
+  "new_exporter_sha256": "7be5abf5644b5d84e3cdcb8ce897ebb3b4b25bf82054e30dff1bff99e90f5c84",
+  "manifest_sha256": "098fdda85bf38c911e66f9338853b8c00bf85a4a6ac8e49fc5702d81877f862c",
+  "reason": "Replace per-shard commits with LFS preupload and bulk commits; honor server Retry-After. Matching, schema, shard bytes and boundaries unchanged.",
+  "verified_files_before_migration": 127
+}

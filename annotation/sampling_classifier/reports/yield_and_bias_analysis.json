@@ -1,0 +1,374 @@
+{
+  "holdout_evaluated": false,
+  "source_diagnostics": [
+    {
+      "setup": "golden_only",
+      "human_grouped": 0.5591894035401396,
+      "human_unseen_domain": 0.44848871064821977,
+      "qwen_grouped": 0.45655430075330605,
+      "qwen_unseen_domain": 0.4322480560383333,
+      "qwen_p50_grouped": 0.48,
+      "qwen_p50_unseen_domain": 0.54
+    },
+    {
+      "setup": "pilot_only",
+      "human_grouped": 0.37408456227258835,
+      "human_unseen_domain": 0.3053221502048697,
+      "qwen_grouped": 0.6029274539403504,
+      "qwen_unseen_domain": 0.5611211883704443,
+      "qwen_p50_grouped": 0.54,
+      "qwen_p50_unseen_domain": 0.58
+    },
+    {
+      "setup": "combined",
+      "human_grouped": 0.5514627153469259,
+      "human_unseen_domain": 0.4406764818925251,
+      "qwen_grouped": 0.5845925523912283,
+      "qwen_unseen_domain": 0.5116872000584399,
+      "qwen_p50_grouped": 0.58,
+      "qwen_p50_unseen_domain": 0.6
+    }
+  ],
+  "conditional_yields": {
+    "duplicate_grouped": {
+      "None": {
+        "support": 262,
+        "old_10k_weighted_composition": {
+          "None": 0.565968357378833,
+          "Minimal–Basic": 0.4162508934826444,
+          "Good–Excellent": 0.00355614982770454,
+          "Problematic Content": 0.01422459931081816
+        }
+      },
+      "Minimal–Basic": {
+        "support": 128,
+        "old_10k_weighted_composition": {
+          "None": 0.058036231156942494,
+          "Minimal–Basic": 0.8690769313892726,
+          "Good–Excellent": 0.04572504766241886,
+          "Problematic Content": 0.027161789791365958
+        }
+      },
+      "Good–Excellent": {
+        "support": 97,
+        "old_10k_weighted_composition": {
+          "None": 0.013297518683013747,
+          "Minimal–Basic": 0.567750857689955,
+          "Good–Excellent": 0.3923565862610037,
+          "Problematic Content": 0.026595037366027495
+        }
+      },
+      "Problematic Content": {
+        "support": 13,
+        "old_10k_weighted_composition": {
+          "None": 0.07123521869212139,
+          "Minimal–Basic": 0.21370565607636416,
+          "Good–Excellent": 0.10549935888303176,
+          "Problematic Content": 0.6095597663484826
+        }
+      },
+      "balance_scenario": {
+        "feasible_under_this_proxy_only": false,
+        "implied_additional_predicted_bucket_counts": [
+          5795.387333032798,
+          -5021.152105765241,
+          8725.764772732444
+        ],
+        "caveat": "Mathematical illustration using old-10k-weighted noisy pilot composition, without 140k candidate inventory, caps or external calibration. Not approved sampling quotas."
+      }
+    },
+    "source_disjoint": {
+      "None": {
+        "support": 277,
+        "old_10k_weighted_composition": {
+          "None": 0.5121359140779324,
+          "Minimal–Basic": 0.47086462650487726,
+          "Good–Excellent": 0.006799783766876212,
+          "Problematic Content": 0.010199675650314318
+        }
+      },
+      "Minimal–Basic": {
+        "support": 110,
+        "old_10k_weighted_composition": {
+          "None": 0.12132159123317972,
+          "Minimal–Basic": 0.7663275976803879,
+          "Good–Excellent": 0.07745292068896971,
+          "Problematic Content": 0.03489789039746258
+        }
+      },
+      "Good–Excellent": {
+        "support": 100,
+        "old_10k_weighted_composition": {
+          "None": 0.012872829319156056,
+          "Minimal–Basic": 0.5944286394706693,
+          "Good–Excellent": 0.3278452171002665,
+          "Problematic Content": 0.06485331410990822
+        }
+      },
+      "Problematic Content": {
+        "support": 13,
+        "old_10k_weighted_composition": {
+          "None": 0.24036535534011697,
+          "Minimal–Basic": 0.16024357022674465,
+          "Good–Excellent": 0.1186603637529044,
+          "Problematic Content": 0.48073071068023393
+        }
+      },
+      "balance_scenario": {
+        "feasible_under_this_proxy_only": false,
+        "implied_additional_predicted_bucket_counts": [
+          7991.438543538598,
+          -10236.307523717489,
+          11744.868980178884
+        ],
+        "caveat": "Mathematical illustration using old-10k-weighted noisy pilot composition, without 140k candidate inventory, caps or external calibration. Not approved sampling quotas."
+      }
+    }
+  },
+  "existing_qwen_vs_human_on_development_only": {
+    "n": 1243,
+    "agreement": 0.6484312148028962,
+    "macro_f1": 0.5206417148092433,
+    "confusion_matrix": [
+      [
+        233,
+        215,
+        4,
+        3
+      ],
+      [
+        67,
+        531,
+        89,
+        5
+      ],
+      [
+        5,
+        28,
+        31,
+        0
+      ],
+      [
+        7,
+        11,
+        3,
+        11
+      ]
+    ]
+  },
+  "golden_sites": [
+    {
+      "site": "wikipedia.org",
+      "n": 366,
+      "classes": {
+        "Minimal–Basic": 334,
+        "Good–Excellent": 18,
+        "Problematic Content": 3,
+        "None": 11
+      }
+    },
+    {
+      "site": "belem.ru",
+      "n": 272,
+      "classes": {
+        "Minimal–Basic": 86,
+        "None": 185,
+        "Good–Excellent": 1
+      }
+    },
+    {
+      "site": "kpfu.ru",
+      "n": 59,
+      "classes": {
+        "Good–Excellent": 2,
+        "Problematic Content": 1,
+        "None": 36,
+        "Minimal–Basic": 20
+      }
+    },
+    {
+      "site": "giylem.tatar",
+      "n": 56,
+      "classes": {
+        "Minimal–Basic": 40,
+        "Good–Excellent": 14,
+        "None": 2
+      }
+    },
+    {
+      "site": "tatarica.org",
+      "n": 35,
+      "classes": {
+        "Minimal–Basic": 31,
+        "Good–Excellent": 1,
+        "Problematic Content": 3
+      }
+    },
+    {
+      "site": "azatliq.org",
+      "n": 34,
+      "classes": {
+        "Minimal–Basic": 22,
+        "None": 10,
+        "Problematic Content": 1,
+        "Good–Excellent": 1
+      }
+    },
+    {
+      "site": "shahrikazan.ru",
+      "n": 19,
+      "classes": {
+        "Good–Excellent": 6,
+        "None": 9,
+        "Minimal–Basic": 4
+      }
+    },
+    {
+      "site": "tatar-inform.tatar",
+      "n": 16,
+      "classes": {
+        "None": 12,
+        "Minimal–Basic": 4
+      }
+    }
+  ],
+  "pilot_sites": [
+    {
+      "site": "azatliq.org",
+      "n": 69,
+      "classes": {
+        "Minimal–Basic": 49,
+        "None": 10,
+        "Good–Excellent": 10
+      }
+    },
+    {
+      "site": "aznakaevo-rt.ru",
+      "n": 38,
+      "classes": {
+        "None": 24,
+        "Minimal–Basic": 14
+      }
+    },
+    {
+      "site": "tatar-inform.tatar",
+      "n": 31,
+      "classes": {
+        "None": 14,
+        "Minimal–Basic": 16,
+        "Problematic Content": 1
+      }
+    },
+    {
+      "site": "kiziltan.ru",
+      "n": 20,
+      "classes": {
+        "Good–Excellent": 7,
+        "None": 3,
+        "Minimal–Basic": 10
+      }
+    },
+    {
+      "site": "intertat.tatar",
+      "n": 20,
+      "classes": {
+        "Minimal–Basic": 13,
+        "None": 3,
+        "Good–Excellent": 4
+      }
+    },
+    {
+      "site": "tatar-congress.org",
+      "n": 18,
+      "classes": {
+        "None": 7,
+        "Minimal–Basic": 11
+      }
+    },
+    {
+      "site": "kpfu.ru",
+      "n": 17,
+      "classes": {
+        "Minimal–Basic": 13,
+        "None": 3,
+        "Good–Excellent": 1
+      }
+    },
+    {
+      "site": "nashcheremshan.ru",
+      "n": 17,
+      "classes": {
+        "None": 11,
+        "Minimal–Basic": 6
+      }
+    }
+  ],
+  "text_only_ablation": [
+    {
+      "scheme": "duplicate_grouped",
+      "golden_macro_f1": 0.5496288878401819,
+      "pilot_macro_f1": 0.6538352355636845,
+      "pilot_p50": 0.66,
+      "domain_only_p50": 0.24,
+      "delta_bootstrap": {
+        "point": 0.28,
+        "conditional_group_bootstrap_95": [
+          0.10000000000000003,
+          0.42
+        ],
+        "replicates": 1000,
+        "caveat": "Conditional on fixed OOF fits, not a retraining bootstrap or correction for selection among models."
+      }
+    },
+    {
+      "scheme": "source_disjoint",
+      "golden_macro_f1": 0.5120072537112011,
+      "pilot_macro_f1": 0.6296683769240154,
+      "pilot_p50": 0.66,
+      "domain_only_p50": 0.06,
+      "delta_bootstrap": {
+        "point": 0.28,
+        "conditional_group_bootstrap_95": [
+          0.11999999999999994,
+          0.42
+        ],
+        "replicates": 1000,
+        "caveat": "Conditional on fixed OOF fits, not a retraining bootstrap or correction for selection among models."
+      }
+    }
+  ],
+  "old_10k_design_based_class_estimates": {
+    "None": {
+      "fraction": 0.33734200000000003,
+      "expected_old_10k_count": 3373.4200000000005,
+      "approximate_stratified_95": [
+        0.3008512901485858,
+        0.37383270985141426
+      ]
+    },
+    "Minimal–Basic": {
+      "fraction": 0.5506840000000001,
+      "expected_old_10k_count": 5506.840000000001,
+      "approximate_stratified_95": [
+        0.5090415686932762,
+        0.5923264313067239
+      ]
+    },
+    "Good–Excellent": {
+      "fraction": 0.075822,
+      "expected_old_10k_count": 758.22,
+      "approximate_stratified_95": [
+        0.055154165350482766,
+        0.09648983464951724
+      ]
+    },
+    "Problematic Content": {
+      "fraction": 0.036152000000000004,
+      "expected_old_10k_count": 361.52000000000004,
+      "approximate_stratified_95": [
+        0.018420154614366333,
+        0.05388384538563368
+      ]
+    }
+  }
+}

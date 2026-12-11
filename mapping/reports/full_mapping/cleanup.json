@@ -1,0 +1,10 @@
+{
+  "verified_revision": "bc3e29a75f07390adf64eb8ab2842c8b64070c6b",
+  "removed": [
+    "mapping/data",
+    "sampling/cache",
+    "golden_crawlres_fineweb",
+    "crawlres_sample_10k"
+  ],
+  "bytes_removed": 25069547673
+}

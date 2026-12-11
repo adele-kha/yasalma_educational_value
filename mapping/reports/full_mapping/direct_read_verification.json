@@ -1,0 +1,18 @@
+[
+  {
+    "split": "train",
+    "file_rows": 17000,
+    "columns": 53,
+    "readable": true,
+    "fineweb_text_chars": 3288,
+    "crawl_res_text_chars": 3266
+  },
+  {
+    "split": "test",
+    "file_rows": 1557,
+    "columns": 53,
+    "readable": true,
+    "fineweb_text_chars": 3098,
+    "crawl_res_text_chars": 3167
+  }
+]

@@ -1,0 +1,1322 @@
+[
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 0,
+    "branch": "rule_scores",
+    "objective": "source_macro_f1",
+    "alpha": 0.0,
+    "inner_curve": [
+      {
+        "alpha": 0.0,
+        "score": 0.5413970420446503
+      },
+      {
+        "alpha": 0.05,
+        "score": 0.5408469756443524
+      },
+      {
+        "alpha": 0.1,
+        "score": 0.5318976540508241
+      },
+      {
+        "alpha": 0.2,
+        "score": 0.4912040620337894
+      },
+      {
+        "alpha": 0.35,
+        "score": 0.4268377957645103
+      },
+      {
+        "alpha": 0.5,
+        "score": 0.3714253310522684
+      }
+    ]
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 0,
+    "branch": "rule_scores",
+    "objective": "source_ge_top_decile",
+    "alpha": 0.1,
+    "inner_curve": [
+      {
+        "alpha": 0.0,
+        "score": 0.4136836760599137
+      },
+      {
+        "alpha": 0.05,
+        "score": 0.4265041888804265
+      },
+      {
+        "alpha": 0.1,
+        "score": 0.43145468392993147
+      },
+      {
+        "alpha": 0.2,
+        "score": 0.41863417110941864
+      },
+      {
+        "alpha": 0.35,
+        "score": 0.41863417110941864
+      },
+      {
+        "alpha": 0.5,
+        "score": 0.4136836760599137
+      }
+    ]
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 0,
+    "branch": "learned_heuristics",
+    "objective": "source_macro_f1",
+    "alpha": 0.0,
+    "inner_curve": [
+      {
+        "alpha": 0.0,
+        "score": 0.5413970420446503
+      },
+      {
+        "alpha": 0.05,
+        "score": 0.5219031564520199
+      },
+      {
+        "alpha": 0.1,
+        "score": 0.5202583714650213
+      },
+      {
+        "alpha": 0.2,
+        "score": 0.5028390204806434
+      },
+      {
+        "alpha": 0.35,
+        "score": 0.49149034171995437
+      },
+      {
+        "alpha": 0.5,
+        "score": 0.499610096622405
+      }
+    ]
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 0,
+    "branch": "learned_heuristics",
+    "objective": "source_ge_top_decile",
+    "alpha": 0.0,
+    "inner_curve": [
+      {
+        "alpha": 0.0,
+        "score": 0.4136836760599137
+      },
+      {
+        "alpha": 0.05,
+        "score": 0.40873318101040873
+      },
+      {
+        "alpha": 0.1,
+        "score": 0.40873318101040873
+      },
+      {
+        "alpha": 0.2,
+        "score": 0.40873318101040873
+      },
+      {
+        "alpha": 0.35,
+        "score": 0.38309215536938307
+      },
+      {
+        "alpha": 0.5,
+        "score": 0.3653211474993653
+      }
+    ]
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 1,
+    "branch": "rule_scores",
+    "objective": "source_macro_f1",
+    "alpha": 0.0,
+    "inner_curve": [
+      {
+        "alpha": 0.0,
+        "score": 0.5471995689135951
+      },
+      {
+        "alpha": 0.05,
+        "score": 0.5252547147459159
+      },
+      {
+        "alpha": 0.1,
+        "score": 0.5133387002228404
+      },
+      {
+        "alpha": 0.2,
+        "score": 0.4635939046422659
+      },
+      {
+        "alpha": 0.35,
+        "score": 0.38617939846669447
+      },
+      {
+        "alpha": 0.5,
+        "score": 0.3509666726580402
+      }
+    ]
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 1,
+    "branch": "rule_scores",
+    "objective": "source_ge_top_decile",
+    "alpha": 0.1,
+    "inner_curve": [
+      {
+        "alpha": 0.0,
+        "score": 0.4180832717418083
+      },
+      {
+        "alpha": 0.05,
+        "score": 0.4353288987435329
+      },
+      {
+        "alpha": 0.1,
+        "score": 0.45257452574525747
+      },
+      {
+        "alpha": 0.2,
+        "score": 0.44247351564424736
+      },
+      {
+        "alpha": 0.35,
+        "score": 0.44752402069475244
+      },
+      {
+        "alpha": 0.5,
+        "score": 0.45257452574525747
+      }
+    ]
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 1,
+    "branch": "learned_heuristics",
+    "objective": "source_macro_f1",
+    "alpha": 0.2,
+    "inner_curve": [
+      {
+        "alpha": 0.0,
+        "score": 0.5471995689135951
+      },
+      {
+        "alpha": 0.05,
+        "score": 0.5423793145973866
+      },
+      {
+        "alpha": 0.1,
+        "score": 0.556490796955139
+      },
+      {
+        "alpha": 0.2,
+        "score": 0.5757448164303001
+      },
+      {
+        "alpha": 0.35,
+        "score": 0.545169175763971
+      },
+      {
+        "alpha": 0.5,
+        "score": 0.49785523428602974
+      }
+    ]
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 1,
+    "branch": "learned_heuristics",
+    "objective": "source_ge_top_decile",
+    "alpha": 0.05,
+    "inner_curve": [
+      {
+        "alpha": 0.0,
+        "score": 0.4180832717418083
+      },
+      {
+        "alpha": 0.05,
+        "score": 0.43027839369302784
+      },
+      {
+        "alpha": 0.1,
+        "score": 0.4180832717418083
+      },
+      {
+        "alpha": 0.2,
+        "score": 0.4180832717418083
+      },
+      {
+        "alpha": 0.35,
+        "score": 0.40083764474008376
+      },
+      {
+        "alpha": 0.5,
+        "score": 0.37139689578713975
+      }
+    ]
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 2,
+    "branch": "rule_scores",
+    "objective": "source_macro_f1",
+    "alpha": 0.0,
+    "inner_curve": [
+      {
+        "alpha": 0.0,
+        "score": 0.5475404513059348
+      },
+      {
+        "alpha": 0.05,
+        "score": 0.5385552873994708
+      },
+      {
+        "alpha": 0.1,
+        "score": 0.5408223838741277
+      },
+      {
+        "alpha": 0.2,
+        "score": 0.49360879185762646
+      },
+      {
+        "alpha": 0.35,
+        "score": 0.42824914869799435
+      },
+      {
+        "alpha": 0.5,
+        "score": 0.38476006384531564
+      }
+    ]
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 2,
+    "branch": "rule_scores",
+    "objective": "source_ge_top_decile",
+    "alpha": 0.35,
+    "inner_curve": [
+      {
+        "alpha": 0.0,
+        "score": 0.381559405940594
+      },
+      {
+        "alpha": 0.05,
+        "score": 0.3940594059405941
+      },
+      {
+        "alpha": 0.1,
+        "score": 0.39900990099009903
+      },
+      {
+        "alpha": 0.2,
+        "score": 0.3914603960396039
+      },
+      {
+        "alpha": 0.35,
+        "score": 0.40396039603960393
+      },
+      {
+        "alpha": 0.5,
+        "score": 0.39900990099009903
+      }
+    ]
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 2,
+    "branch": "learned_heuristics",
+    "objective": "source_macro_f1",
+    "alpha": 0.2,
+    "inner_curve": [
+      {
+        "alpha": 0.0,
+        "score": 0.5475404513059348
+      },
+      {
+        "alpha": 0.05,
+        "score": 0.5560368608102246
+      },
+      {
+        "alpha": 0.1,
+        "score": 0.5653800576527621
+      },
+      {
+        "alpha": 0.2,
+        "score": 0.579068313348032
+      },
+      {
+        "alpha": 0.35,
+        "score": 0.5474043369951838
+      },
+      {
+        "alpha": 0.5,
+        "score": 0.5173830210706222
+      }
+    ]
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 2,
+    "branch": "learned_heuristics",
+    "objective": "source_ge_top_decile",
+    "alpha": 0.1,
+    "inner_curve": [
+      {
+        "alpha": 0.0,
+        "score": 0.381559405940594
+      },
+      {
+        "alpha": 0.05,
+        "score": 0.3940594059405941
+      },
+      {
+        "alpha": 0.1,
+        "score": 0.39900990099009903
+      },
+      {
+        "alpha": 0.2,
+        "score": 0.37660891089108905
+      },
+      {
+        "alpha": 0.35,
+        "score": 0.37896039603960396
+      },
+      {
+        "alpha": 0.5,
+        "score": 0.37896039603960396
+      }
+    ]
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 3,
+    "branch": "rule_scores",
+    "objective": "source_macro_f1",
+    "alpha": 0.0,
+    "inner_curve": [
+      {
+        "alpha": 0.0,
+        "score": 0.5813192286168973
+      },
+      {
+        "alpha": 0.05,
+        "score": 0.5770273784443483
+      },
+      {
+        "alpha": 0.1,
+        "score": 0.5532905846320475
+      },
+      {
+        "alpha": 0.2,
+        "score": 0.49839328216324996
+      },
+      {
+        "alpha": 0.35,
+        "score": 0.41286469465011755
+      },
+      {
+        "alpha": 0.5,
+        "score": 0.3745174182450175
+      }
+    ]
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 3,
+    "branch": "rule_scores",
+    "objective": "source_ge_top_decile",
+    "alpha": 0.0,
+    "inner_curve": [
+      {
+        "alpha": 0.0,
+        "score": 0.45146341463414635
+      },
+      {
+        "alpha": 0.05,
+        "score": 0.45146341463414635
+      },
+      {
+        "alpha": 0.1,
+        "score": 0.43926829268292683
+      },
+      {
+        "alpha": 0.2,
+        "score": 0.45146341463414635
+      },
+      {
+        "alpha": 0.35,
+        "score": 0.4414634146341464
+      },
+      {
+        "alpha": 0.5,
+        "score": 0.4364634146341464
+      }
+    ]
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 3,
+    "branch": "learned_heuristics",
+    "objective": "source_macro_f1",
+    "alpha": 0.1,
+    "inner_curve": [
+      {
+        "alpha": 0.0,
+        "score": 0.5813192286168973
+      },
+      {
+        "alpha": 0.05,
+        "score": 0.5840322772347171
+      },
+      {
+        "alpha": 0.1,
+        "score": 0.5882551350754537
+      },
+      {
+        "alpha": 0.2,
+        "score": 0.5858981655614288
+      },
+      {
+        "alpha": 0.35,
+        "score": 0.5526743253246275
+      },
+      {
+        "alpha": 0.5,
+        "score": 0.5373716304571637
+      }
+    ]
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 3,
+    "branch": "learned_heuristics",
+    "objective": "source_ge_top_decile",
+    "alpha": 0.1,
+    "inner_curve": [
+      {
+        "alpha": 0.0,
+        "score": 0.45146341463414635
+      },
+      {
+        "alpha": 0.05,
+        "score": 0.45146341463414635
+      },
+      {
+        "alpha": 0.1,
+        "score": 0.45646341463414636
+      },
+      {
+        "alpha": 0.2,
+        "score": 0.45146341463414635
+      },
+      {
+        "alpha": 0.35,
+        "score": 0.44426829268292684
+      },
+      {
+        "alpha": 0.5,
+        "score": 0.44426829268292684
+      }
+    ]
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 4,
+    "branch": "rule_scores",
+    "objective": "source_macro_f1",
+    "alpha": 0.05,
+    "inner_curve": [
+      {
+        "alpha": 0.0,
+        "score": 0.5946423800929268
+      },
+      {
+        "alpha": 0.05,
+        "score": 0.5950606504295477
+      },
+      {
+        "alpha": 0.1,
+        "score": 0.5871720952779806
+      },
+      {
+        "alpha": 0.2,
+        "score": 0.5223503108291624
+      },
+      {
+        "alpha": 0.35,
+        "score": 0.45119440284579915
+      },
+      {
+        "alpha": 0.5,
+        "score": 0.3962921336191493
+      }
+    ]
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 4,
+    "branch": "rule_scores",
+    "objective": "source_ge_top_decile",
+    "alpha": 0.1,
+    "inner_curve": [
+      {
+        "alpha": 0.0,
+        "score": 0.43742301059374233
+      },
+      {
+        "alpha": 0.05,
+        "score": 0.44247351564424736
+      },
+      {
+        "alpha": 0.1,
+        "score": 0.45257452574525747
+      },
+      {
+        "alpha": 0.2,
+        "score": 0.44542990884454303
+      },
+      {
+        "alpha": 0.35,
+        "score": 0.44542990884454303
+      },
+      {
+        "alpha": 0.5,
+        "score": 0.44037940379403795
+      }
+    ]
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 4,
+    "branch": "learned_heuristics",
+    "objective": "source_macro_f1",
+    "alpha": 0.1,
+    "inner_curve": [
+      {
+        "alpha": 0.0,
+        "score": 0.5946423800929268
+      },
+      {
+        "alpha": 0.05,
+        "score": 0.5930871816968658
+      },
+      {
+        "alpha": 0.1,
+        "score": 0.6022166947859974
+      },
+      {
+        "alpha": 0.2,
+        "score": 0.5859637216451158
+      },
+      {
+        "alpha": 0.35,
+        "score": 0.547202577767476
+      },
+      {
+        "alpha": 0.5,
+        "score": 0.5136302833038038
+      }
+    ]
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 4,
+    "branch": "learned_heuristics",
+    "objective": "source_ge_top_decile",
+    "alpha": 0.0,
+    "inner_curve": [
+      {
+        "alpha": 0.0,
+        "score": 0.43742301059374233
+      },
+      {
+        "alpha": 0.05,
+        "score": 0.4353288987435329
+      },
+      {
+        "alpha": 0.1,
+        "score": 0.4353288987435329
+      },
+      {
+        "alpha": 0.2,
+        "score": 0.4180832717418083
+      },
+      {
+        "alpha": 0.35,
+        "score": 0.4130327666913033
+      },
+      {
+        "alpha": 0.5,
+        "score": 0.38864252278886424
+      }
+    ]
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 0,
+    "branch": "rule_scores",
+    "objective": "source_macro_f1",
+    "alpha": 0.0,
+    "inner_curve": [
+      {
+        "alpha": 0.0,
+        "score": 0.5658383599012928
+      },
+      {
+        "alpha": 0.05,
+        "score": 0.5454473165549586
+      },
+      {
+        "alpha": 0.1,
+        "score": 0.540404241696532
+      },
+      {
+        "alpha": 0.2,
+        "score": 0.4956703245527198
+      },
+      {
+        "alpha": 0.35,
+        "score": 0.42219799442995376
+      },
+      {
+        "alpha": 0.5,
+        "score": 0.42222796993206324
+      }
+    ]
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 0,
+    "branch": "rule_scores",
+    "objective": "source_ge_top_decile",
+    "alpha": 0.1,
+    "inner_curve": [
+      {
+        "alpha": 0.0,
+        "score": 0.445679012345679
+      },
+      {
+        "alpha": 0.05,
+        "score": 0.4506172839506173
+      },
+      {
+        "alpha": 0.1,
+        "score": 0.4567901234567901
+      },
+      {
+        "alpha": 0.2,
+        "score": 0.445679012345679
+      },
+      {
+        "alpha": 0.35,
+        "score": 0.445679012345679
+      },
+      {
+        "alpha": 0.5,
+        "score": 0.43333333333333335
+      }
+    ]
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 0,
+    "branch": "learned_heuristics",
+    "objective": "source_macro_f1",
+    "alpha": 0.05,
+    "inner_curve": [
+      {
+        "alpha": 0.0,
+        "score": 0.5658383599012928
+      },
+      {
+        "alpha": 0.05,
+        "score": 0.5856511631862362
+      },
+      {
+        "alpha": 0.1,
+        "score": 0.5798223518168848
+      },
+      {
+        "alpha": 0.2,
+        "score": 0.5550270983164022
+      },
+      {
+        "alpha": 0.35,
+        "score": 0.4914590020945904
+      },
+      {
+        "alpha": 0.5,
+        "score": 0.45409450124643475
+      }
+    ]
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 0,
+    "branch": "learned_heuristics",
+    "objective": "source_ge_top_decile",
+    "alpha": 0.2,
+    "inner_curve": [
+      {
+        "alpha": 0.0,
+        "score": 0.445679012345679
+      },
+      {
+        "alpha": 0.05,
+        "score": 0.43333333333333335
+      },
+      {
+        "alpha": 0.1,
+        "score": 0.4395061728395062
+      },
+      {
+        "alpha": 0.2,
+        "score": 0.48518518518518516
+      },
+      {
+        "alpha": 0.35,
+        "score": 0.4395061728395062
+      },
+      {
+        "alpha": 0.5,
+        "score": 0.4061728395061728
+      }
+    ]
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 1,
+    "branch": "rule_scores",
+    "objective": "source_macro_f1",
+    "alpha": 0.0,
+    "inner_curve": [
+      {
+        "alpha": 0.0,
+        "score": 0.5354624490134237
+      },
+      {
+        "alpha": 0.05,
+        "score": 0.5297951149551834
+      },
+      {
+        "alpha": 0.1,
+        "score": 0.5184401249516967
+      },
+      {
+        "alpha": 0.2,
+        "score": 0.4655327020780517
+      },
+      {
+        "alpha": 0.35,
+        "score": 0.3474343009597204
+      },
+      {
+        "alpha": 0.5,
+        "score": 0.34446220123866256
+      }
+    ]
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 1,
+    "branch": "rule_scores",
+    "objective": "source_ge_top_decile",
+    "alpha": 0.2,
+    "inner_curve": [
+      {
+        "alpha": 0.0,
+        "score": 0.44884004884004886
+      },
+      {
+        "alpha": 0.05,
+        "score": 0.45982905982905986
+      },
+      {
+        "alpha": 0.1,
+        "score": 0.46532356532356534
+      },
+      {
+        "alpha": 0.2,
+        "score": 0.48754578754578753
+      },
+      {
+        "alpha": 0.35,
+        "score": 0.482051282051282
+      },
+      {
+        "alpha": 0.5,
+        "score": 0.47655677655677653
+      }
+    ]
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 1,
+    "branch": "learned_heuristics",
+    "objective": "source_macro_f1",
+    "alpha": 0.05,
+    "inner_curve": [
+      {
+        "alpha": 0.0,
+        "score": 0.5354624490134237
+      },
+      {
+        "alpha": 0.05,
+        "score": 0.5432432676434373
+      },
+      {
+        "alpha": 0.1,
+        "score": 0.5381856846244395
+      },
+      {
+        "alpha": 0.2,
+        "score": 0.5305314391344735
+      },
+      {
+        "alpha": 0.35,
+        "score": 0.5003031210287844
+      },
+      {
+        "alpha": 0.5,
+        "score": 0.43804122618402724
+      }
+    ]
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 1,
+    "branch": "learned_heuristics",
+    "objective": "source_ge_top_decile",
+    "alpha": 0.0,
+    "inner_curve": [
+      {
+        "alpha": 0.0,
+        "score": 0.44884004884004886
+      },
+      {
+        "alpha": 0.05,
+        "score": 0.43772893772893773
+      },
+      {
+        "alpha": 0.1,
+        "score": 0.4322344322344322
+      },
+      {
+        "alpha": 0.2,
+        "score": 0.4267399267399267
+      },
+      {
+        "alpha": 0.35,
+        "score": 0.41562881562881565
+      },
+      {
+        "alpha": 0.5,
+        "score": 0.3824175824175824
+      }
+    ]
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 2,
+    "branch": "rule_scores",
+    "objective": "source_macro_f1",
+    "alpha": 0.05,
+    "inner_curve": [
+      {
+        "alpha": 0.0,
+        "score": 0.44777888006458033
+      },
+      {
+        "alpha": 0.05,
+        "score": 0.4558067961104936
+      },
+      {
+        "alpha": 0.1,
+        "score": 0.4503037464073767
+      },
+      {
+        "alpha": 0.2,
+        "score": 0.40098094673930773
+      },
+      {
+        "alpha": 0.35,
+        "score": 0.3128269020591721
+      },
+      {
+        "alpha": 0.5,
+        "score": 0.3077121456887624
+      }
+    ]
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 2,
+    "branch": "rule_scores",
+    "objective": "source_ge_top_decile",
+    "alpha": 0.1,
+    "inner_curve": [
+      {
+        "alpha": 0.0,
+        "score": 0.3856064549713691
+      },
+      {
+        "alpha": 0.05,
+        "score": 0.38118167621030713
+      },
+      {
+        "alpha": 0.1,
+        "score": 0.39003123373243104
+      },
+      {
+        "alpha": 0.2,
+        "score": 0.3709005726184279
+      },
+      {
+        "alpha": 0.35,
+        "score": 0.3561946902654867
+      },
+      {
+        "alpha": 0.5,
+        "score": 0.3561946902654867
+      }
+    ]
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 2,
+    "branch": "learned_heuristics",
+    "objective": "source_macro_f1",
+    "alpha": 0.1,
+    "inner_curve": [
+      {
+        "alpha": 0.0,
+        "score": 0.44777888006458033
+      },
+      {
+        "alpha": 0.05,
+        "score": 0.47377507182368006
+      },
+      {
+        "alpha": 0.1,
+        "score": 0.49807260158543126
+      },
+      {
+        "alpha": 0.2,
+        "score": 0.4956352790017723
+      },
+      {
+        "alpha": 0.35,
+        "score": 0.46324505105134467
+      },
+      {
+        "alpha": 0.5,
+        "score": 0.40916772459335127
+      }
+    ]
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 2,
+    "branch": "learned_heuristics",
+    "objective": "source_ge_top_decile",
+    "alpha": 0.0,
+    "inner_curve": [
+      {
+        "alpha": 0.0,
+        "score": 0.3856064549713691
+      },
+      {
+        "alpha": 0.05,
+        "score": 0.36647579385736595
+      },
+      {
+        "alpha": 0.1,
+        "score": 0.36647579385736595
+      },
+      {
+        "alpha": 0.2,
+        "score": 0.3561946902654867
+      },
+      {
+        "alpha": 0.35,
+        "score": 0.3561946902654867
+      },
+      {
+        "alpha": 0.5,
+        "score": 0.33263925039042164
+      }
+    ]
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 3,
+    "branch": "rule_scores",
+    "objective": "source_macro_f1",
+    "alpha": 0.0,
+    "inner_curve": [
+      {
+        "alpha": 0.0,
+        "score": 0.4632861694888281
+      },
+      {
+        "alpha": 0.05,
+        "score": 0.46139475508431854
+      },
+      {
+        "alpha": 0.1,
+        "score": 0.4493997256013804
+      },
+      {
+        "alpha": 0.2,
+        "score": 0.4207011695072444
+      },
+      {
+        "alpha": 0.35,
+        "score": 0.318867506400376
+      },
+      {
+        "alpha": 0.5,
+        "score": 0.31490394547150513
+      }
+    ]
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 3,
+    "branch": "rule_scores",
+    "objective": "source_ge_top_decile",
+    "alpha": 0.0,
+    "inner_curve": [
+      {
+        "alpha": 0.0,
+        "score": 0.4082547169811321
+      },
+      {
+        "alpha": 0.05,
+        "score": 0.4082547169811321
+      },
+      {
+        "alpha": 0.1,
+        "score": 0.40047169811320754
+      },
+      {
+        "alpha": 0.2,
+        "score": 0.39575471698113207
+      },
+      {
+        "alpha": 0.35,
+        "score": 0.3910377358490566
+      },
+      {
+        "alpha": 0.5,
+        "score": 0.38632075471698113
+      }
+    ]
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 3,
+    "branch": "learned_heuristics",
+    "objective": "source_macro_f1",
+    "alpha": 0.05,
+    "inner_curve": [
+      {
+        "alpha": 0.0,
+        "score": 0.4632861694888281
+      },
+      {
+        "alpha": 0.05,
+        "score": 0.4817521815807111
+      },
+      {
+        "alpha": 0.1,
+        "score": 0.47045409681681966
+      },
+      {
+        "alpha": 0.2,
+        "score": 0.4719535867513458
+      },
+      {
+        "alpha": 0.35,
+        "score": 0.4340354145835633
+      },
+      {
+        "alpha": 0.5,
+        "score": 0.38470581986953645
+      }
+    ]
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 3,
+    "branch": "learned_heuristics",
+    "objective": "source_ge_top_decile",
+    "alpha": 0.0,
+    "inner_curve": [
+      {
+        "alpha": 0.0,
+        "score": 0.4082547169811321
+      },
+      {
+        "alpha": 0.05,
+        "score": 0.3910377358490566
+      },
+      {
+        "alpha": 0.1,
+        "score": 0.4035377358490566
+      },
+      {
+        "alpha": 0.2,
+        "score": 0.38797169811320753
+      },
+      {
+        "alpha": 0.35,
+        "score": 0.38490566037735846
+      },
+      {
+        "alpha": 0.5,
+        "score": 0.342688679245283
+      }
+    ]
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 4,
+    "branch": "rule_scores",
+    "objective": "source_macro_f1",
+    "alpha": 0.0,
+    "inner_curve": [
+      {
+        "alpha": 0.0,
+        "score": 0.5354437065863185
+      },
+      {
+        "alpha": 0.05,
+        "score": 0.5244933112400674
+      },
+      {
+        "alpha": 0.1,
+        "score": 0.510610330429477
+      },
+      {
+        "alpha": 0.2,
+        "score": 0.47093819165882644
+      },
+      {
+        "alpha": 0.35,
+        "score": 0.3727894472765093
+      },
+      {
+        "alpha": 0.5,
+        "score": 0.3642682004994868
+      }
+    ]
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 4,
+    "branch": "rule_scores",
+    "objective": "source_ge_top_decile",
+    "alpha": 0.1,
+    "inner_curve": [
+      {
+        "alpha": 0.0,
+        "score": 0.4478557504873294
+      },
+      {
+        "alpha": 0.05,
+        "score": 0.45248538011695905
+      },
+      {
+        "alpha": 0.1,
+        "score": 0.48806042884990253
+      },
+      {
+        "alpha": 0.2,
+        "score": 0.47953216374269003
+      },
+      {
+        "alpha": 0.35,
+        "score": 0.4702729044834308
+      },
+      {
+        "alpha": 0.5,
+        "score": 0.46564327485380114
+      }
+    ]
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 4,
+    "branch": "learned_heuristics",
+    "objective": "source_macro_f1",
+    "alpha": 0.1,
+    "inner_curve": [
+      {
+        "alpha": 0.0,
+        "score": 0.5354437065863185
+      },
+      {
+        "alpha": 0.05,
+        "score": 0.5464673877018376
+      },
+      {
+        "alpha": 0.1,
+        "score": 0.5583260523007223
+      },
+      {
+        "alpha": 0.2,
+        "score": 0.5579006504548173
+      },
+      {
+        "alpha": 0.35,
+        "score": 0.4725278083568876
+      },
+      {
+        "alpha": 0.5,
+        "score": 0.418827475319175
+      }
+    ]
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 4,
+    "branch": "learned_heuristics",
+    "objective": "source_ge_top_decile",
+    "alpha": 0.2,
+    "inner_curve": [
+      {
+        "alpha": 0.0,
+        "score": 0.4478557504873294
+      },
+      {
+        "alpha": 0.05,
+        "score": 0.43469785575048736
+      },
+      {
+        "alpha": 0.1,
+        "score": 0.46174463937621835
+      },
+      {
+        "alpha": 0.2,
+        "score": 0.46637426900584794
+      },
+      {
+        "alpha": 0.35,
+        "score": 0.46637426900584794
+      },
+      {
+        "alpha": 0.5,
+        "score": 0.4485867446393762
+      }
+    ]
+  }
+]

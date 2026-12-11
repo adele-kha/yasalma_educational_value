@@ -1,0 +1,61 @@
+{
+  "rows": 1557,
+  "candidate_pairs": 1970,
+  "match_labels": {
+    "exact_match": 151,
+    "same_page": 1073,
+    "near_match": 226,
+    "weak_match": 47,
+    "not_found": 60
+  },
+  "human_disagreements": 3,
+  "model_label_coverage": {
+    "qwen": 1557,
+    "muse": 1557
+  },
+  "qwen_run": "/Users/adeliakhasanova/yasalma_educational_value/annotation/evaluation/runs/qwen38-27b-human-inspired",
+  "muse_run": "/Users/adeliakhasanova/yasalma_educational_value/annotation/evaluation/runs/muse-spark-open-human-inspired",
+  "qwen_manifest": {
+    "model": "Qwen/Qwen3.8-27B",
+    "base_url": "https://api.tokenfactory.nebius.com/v1",
+    "temperature": 0,
+    "max_tokens": 4096,
+    "source_sha256": "0b801f6b86cd468ef49f085257a2cff5329d354c43c6ead38f93a6807e17be14",
+    "prompt_sha256": "6a4f6956fc01e9dad42a9d4f3af10b5a7aeac3a315a3a804d1c3517015054eaa"
+  },
+  "muse_manifest": {
+    "model": "meta-models/muse-spark-open",
+    "base_url": "https://api.tokenfactory.nebius.com/v1",
+    "temperature": 0,
+    "max_tokens": 4096,
+    "source_sha256": "0b801f6b86cd468ef49f085257a2cff5329d354c43c6ead38f93a6807e17be14",
+    "prompt_sha256": "6a4f6956fc01e9dad42a9d4f3af10b5a7aeac3a315a3a804d1c3517015054eaa"
+  },
+  "source_datasets": {
+    "reference": {
+      "repo": "data-is-better-together/fineweb-c",
+      "revision": "913fc6250ca94f032bce31a6e5fa9363ea27ba73"
+    },
+    "fineweb": {
+      "repo": "HuggingFaceFW/fineweb-2",
+      "revision": "af9c13333eb981300149d5ca60a8e9d659b276b9"
+    },
+    "crawl": {
+      "repo": "yasalma/crawl-res",
+      "revision": "dc8f0d22c2287e5f8214b26992d87a176aa454a4"
+    }
+  },
+  "inputs_sha256": {
+    "/Users/adeliakhasanova/yasalma_educational_value/annotation/data/tat_Cyrl-train.parquet": "0b801f6b86cd468ef49f085257a2cff5329d354c43c6ead38f93a6807e17be14",
+    "/Users/adeliakhasanova/yasalma_educational_value/mapping/data/reference_pairs.parquet": "0fafaa2c7ab64f5828e6008a30d1a83ca94024e72189c6457817442b35f249bc",
+    "/Users/adeliakhasanova/yasalma_educational_value/mapping/data/golden_remaining_v2/candidates.parquet": "e995b57cd1adde6c1356306c310b8e7b84025717eebf76f9ae2b6f370bb9c8e6",
+    "/Users/adeliakhasanova/yasalma_educational_value/mapping/data/golden_remaining_v2/print_url_candidates.parquet": "1d44bfca105e466eb4b76be236da2af8c9d6610b750722036a487f927308812f",
+    "/Users/adeliakhasanova/yasalma_educational_value/mapping/data/reference_metadata.parquet": "5abb64a4fbc8ce18ce8f87347fce26849aabc9b35d0aa9811d66d7788fcbe59a",
+    "/Users/adeliakhasanova/yasalma_educational_value/mapping/data/reference_candidate_audit.parquet": "2e89b03ebd2180d2c11ad6cbfeeda86772b51c3ae5d885f043a5157ffe1448a3",
+    "/Users/adeliakhasanova/yasalma_educational_value/annotation/evaluation/runs/qwen38-27b-human-inspired/llm_annotations.parquet": "2bf4e3fb1a1e97705215a9e2cd9314e3228b9673e30066cb72a656c1da0cb9e6",
+    "/Users/adeliakhasanova/yasalma_educational_value/annotation/evaluation/runs/muse-spark-open-human-inspired/llm_annotations.parquet": "2979ee5722d17af8444f5ba1bc6156702fdb54bb13f0dd8e72de2549988a8ce8"
+  },
+  "selection": "One row per golden ID. Exact text > same page > near/partial/reordered > weak/URL-only. Within category: highest character/compact similarity, then token Dice, then source locator.",
+  "semantic_similarity_used": false,
+  "labels_apply_to": "Existing human, Qwen and Muse labels transferred to every available crawl-res candidate, regardless of match type, as requested. No new inference."
+}

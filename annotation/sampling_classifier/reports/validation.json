@@ -1,0 +1,20 @@
+{
+  "reserved_golden": 311,
+  "holdout_predictions": 0,
+  "reserved_ids_disjoint_from_all_folds": true,
+  "metrics_records": 60,
+  "oof_rows": 52290,
+  "training_setups": [
+    "golden_only",
+    "pilot_only",
+    "combined"
+  ],
+  "new_llm_calls": 0,
+  "new_human_annotations": 0,
+  "current_10k_modified": false,
+  "input_sha256": "43cdaadab2745ececcabfd6aeee5d9864af9c5a4260e873f097dfa99058670cc",
+  "recomputed_macro_f1_records": 60,
+  "max_probability_row_sum_error": 1.601874828338623e-07,
+  "converged_cv_model_fits": 150,
+  "unit_tests_passed": 4
+}

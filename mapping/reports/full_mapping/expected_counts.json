@@ -1,0 +1,15 @@
+{
+  "train_rows": 5596297,
+  "test_rows": 1557,
+  "match_labels": {
+    "near_match": 18730,
+    "same_page": 1499575,
+    "not_found": 3885489,
+    "weak_match": 49983,
+    "exact_match": 142520
+  },
+  "train_crawl_records": 4242258,
+  "train_paired_crawl_records": 1098450,
+  "train_fineweb_records": 1868133,
+  "train_paired_fineweb_records": 1126452
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "yasalma/crawl-res-llm-annotation-10k-subset",
+  "revision": "47d4bfdd6a6e88b922b0c873e8f410e03bb28957",
+  "seed": 42,
+  "allocation": {"high_original": 20, "high_expanded": 20, "none": 40, "uncertain": 10, "random_control": 10},
+  "model": "Qwen/Qwen3.8-27B",
+  "base_url": "https://api.tokenfactory.nebius.com/v1",
+  "temperature": 0,
+  "max_tokens": 4096,
+  "workers": 4,
+  "retries": 3,
+  "prompt": "annotation/evaluation/prompts/prompt_human_annotation_inspired.txt"
+}

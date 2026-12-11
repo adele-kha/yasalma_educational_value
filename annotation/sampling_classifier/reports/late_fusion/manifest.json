@@ -1,0 +1,33 @@
+{
+  "config": {
+    "inner_folds": 3,
+    "alpha_grid": [
+      0.0,
+      0.05,
+      0.1,
+      0.2,
+      0.35,
+      0.5
+    ],
+    "objectives": [
+      "source_macro_f1",
+      "source_ge_top_decile"
+    ],
+    "branches": [
+      "rule_scores",
+      "learned_heuristics"
+    ],
+    "rank_fraction": 0.1,
+    "heuristic_head_C": 1.0,
+    "max_iter": 1200
+  },
+  "baseline_manifest_sha256": "29ef6dc4dd5f7146004ec617138f5f74135295e7b8d2c3eabd7c7f1263f5fb01",
+  "holdout_sha256": "4cdfbbf22276713fd8fb6c3ce4cd3e2827024af7a8cf93ebb9697e2222ff5953",
+  "folds_sha256": "e52c891fe89d5093010b8ee9fba56287fa12c8d14f04401e37399698ed36f314",
+  "code_sha256": "eb962913083b93143da0491bd8a044bcafcccf7b1fa47ebbf278fdb042f673d8",
+  "population_sha256": "17fbc0f57c0d5ccdeebf7428fec33053a92e4069ae883705152a595978045d10",
+  "policy_sha256": {
+    "sampling/configs/crawlres_10k.json": "656e451168c6421c12fc2fe3e2f90101ec7fadf5703f7e27f4e825dc082c03fe",
+    "sampling/configs/crawlres_10k_exact.json": "38382b7e5fbe0a8063409681e195b29e15dfe2ded8427f866b2c513eda75ee2f"
+  }
+}

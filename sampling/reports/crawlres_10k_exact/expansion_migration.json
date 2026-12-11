@@ -1,0 +1,37 @@
+{
+  "approved_policy": "Original high rules plus literal definition/instruction expansion; retain 4k/4k/1k/1k, record tiers.",
+  "transformed_profiles": 142186,
+  "changed_policy_keys": [
+    "expanded_min_educational_hits",
+    "high_rule_expansion",
+    "pool_fallbacks"
+  ],
+  "reused": [
+    "immutable source payloads",
+    "source lineage",
+    "golden guards",
+    "deduplication",
+    "paragraph frequencies",
+    "length quantiles"
+  ],
+  "invalidated": [
+    "heuristic classification"
+  ],
+  "before_code": {
+    "sampling/sample_exact_crawlres.py": "252edc395e31588ef258f0650500f2e48626226d237455e488ea5f6d2750da76",
+    "sampling/sample_crawlres.py": "2806d906d8181f6fe1e9e42db5a4f845172efc59198676cc467ddc7df6c067af",
+    "sampling/crawlres_features.py": "d5120dd68402c414ebf08d4f07c4e360267e1f1fdd663fcac08f30021b33a0de",
+    "mapping/text_utils.py": "7809f94033ef4073d5692123f7fa7b7ab4190c3f44ee89e2a18849af84503ccf",
+    "mapping/search_remaining.py": "9eac4d4548494271f9e687fb92c5336d9ff1c9b9623317af0aed4360383ca34c",
+    "sampling/audit_crawlres_sample.py": "3640327438f2ae93257479a59bff97aa8735c15357f24ee18a53e5b583b30eb0"
+  },
+  "after_code": {
+    "sampling/sample_exact_crawlres.py": "6cbe2a70d3dfc6809a39ee43e1d552ba9f542596f97e1d789ce3c131950a3516",
+    "sampling/sample_crawlres.py": "5ff4184ae7a40507abdb60dc1d093f0ae9719d88d15ffeb992717666376816c2",
+    "sampling/crawlres_features.py": "7ca462a13a7a0901ae156816623ab2ccd08f7721520cb797c163e5fff4b9750e",
+    "mapping/text_utils.py": "7809f94033ef4073d5692123f7fa7b7ab4190c3f44ee89e2a18849af84503ccf",
+    "mapping/search_remaining.py": "9eac4d4548494271f9e687fb92c5336d9ff1c9b9623317af0aed4360383ca34c",
+    "sampling/audit_crawlres_sample.py": "3640327438f2ae93257479a59bff97aa8735c15357f24ee18a53e5b583b30eb0",
+    "sampling/exact_high_rules.py": "7f0ec99c6f310aa3840a7c11ff9107fac8bd8c4826734c9c4800a62e94627871"
+  }
+}

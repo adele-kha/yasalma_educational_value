@@ -1,0 +1,16 @@
+{
+  "new_model_fits": 210,
+  "reserved_golden": 311,
+  "holdout_predictions": 0,
+  "identical_frozen_folds": true,
+  "source_separated_evaluation": true,
+  "new_llm_calls": 0,
+  "current_10k_modified": false,
+  "metrics_records": 108,
+  "recomputed_macro_f1_records": 108,
+  "unchanged_lr_reference_metrics": 24,
+  "oof_records": 94122,
+  "holdout_ids_absent_from_predictions": true,
+  "max_probability_row_sum_error": 3.3306690738754696e-16,
+  "unit_tests_passed": 7
+}

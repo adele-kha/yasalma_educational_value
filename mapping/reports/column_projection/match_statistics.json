@@ -1,0 +1,32 @@
+{
+  "rows": {
+    "train": 5596297,
+    "test": 1557
+  },
+  "labels": {
+    "train": {
+      "not_found": 3885489,
+      "same_page": 1499575,
+      "near_match": 18730,
+      "exact_match": 142520,
+      "weak_match": 49983
+    },
+    "test": {
+      "near_match": 226,
+      "same_page": 1073,
+      "exact_match": 151,
+      "weak_match": 47,
+      "not_found": 60
+    }
+  },
+  "directions": {
+    "train": {
+      "crawl_only": 3143808,
+      "paired": 1710808,
+      "fineweb_only": 741681
+    },
+    "test": {
+      "golden": 1557
+    }
+  }
+}

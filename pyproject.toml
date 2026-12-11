@@ -6,8 +6,11 @@ requires-python = ">=3.10"
 dependencies = [
     "datasets>=4.0,<5",
     "huggingface-hub>=0.34,<2",
+    "httpx>=0.28,<1",
     "markdown-it-py>=4.3.0",
     "pyahocorasick>=2.3.1",
     "pyarrow>=21",
     "rapidfuzz>=3.14.5",
+    "scikit-learn>=1.5,<2",
+    "xgboost>=2.1,<2.2",
 ]

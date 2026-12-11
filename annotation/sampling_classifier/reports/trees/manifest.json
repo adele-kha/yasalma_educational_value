@@ -1,0 +1,39 @@
+{
+  "config": {
+    "seed": 20261123,
+    "svd_components": 96,
+    "svd_iterations": 5,
+    "workers": 4,
+    "random_forest": {
+      "n_estimators": 250,
+      "min_samples_leaf": 3,
+      "max_features": "sqrt",
+      "max_depth": null
+    },
+    "xgboost": {
+      "n_estimators": 250,
+      "max_depth": 3,
+      "learning_rate": 0.05,
+      "min_child_weight": 3,
+      "reg_lambda": 5,
+      "subsample": 0.9,
+      "colsample_bytree": 0.8
+    },
+    "variants": [
+      "rf_tfidf",
+      "rf_svd",
+      "rf_svd_heuristics",
+      "xgb_svd",
+      "xgb_svd_heuristics",
+      "xgb_heuristics_only",
+      "lr_svd_control"
+    ]
+  },
+  "input_sha256": "43cdaadab2745ececcabfd6aeee5d9864af9c5a4260e873f097dfa99058670cc",
+  "baseline_manifest_sha256": "29ef6dc4dd5f7146004ec617138f5f74135295e7b8d2c3eabd7c7f1263f5fb01",
+  "frozen_folds_sha256": "e52c891fe89d5093010b8ee9fba56287fa12c8d14f04401e37399698ed36f314",
+  "holdout_sha256": "4cdfbbf22276713fd8fb6c3ce4cd3e2827024af7a8cf93ebb9697e2222ff5953",
+  "code_sha256": "9f5c73f6a3620c8b05910cf80160d32e3cc9ccfaf734457bb703ae752bd27737",
+  "sklearn": "1.9.1",
+  "xgboost": "2.1.4"
+}

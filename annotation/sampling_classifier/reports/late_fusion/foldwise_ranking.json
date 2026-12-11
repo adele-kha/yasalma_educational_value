@@ -1,0 +1,1082 @@
+[
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 0,
+    "variant": "tfidf_only",
+    "source": "golden",
+    "n": 239,
+    "k": 24,
+    "good_excellent": 3
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 0,
+    "variant": "tfidf_only",
+    "source": "pilot",
+    "n": 110,
+    "k": 11,
+    "good_excellent": 8
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 0,
+    "variant": "learned_heuristics_only",
+    "source": "golden",
+    "n": 239,
+    "k": 24,
+    "good_excellent": 3
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 0,
+    "variant": "learned_heuristics_only",
+    "source": "pilot",
+    "n": 110,
+    "k": 11,
+    "good_excellent": 8
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 0,
+    "variant": "rule_scores__source_macro_f1",
+    "source": "golden",
+    "n": 239,
+    "k": 24,
+    "good_excellent": 3
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 0,
+    "variant": "rule_scores__source_macro_f1",
+    "source": "pilot",
+    "n": 110,
+    "k": 11,
+    "good_excellent": 8
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 0,
+    "variant": "rule_scores__source_ge_top_decile",
+    "source": "golden",
+    "n": 239,
+    "k": 24,
+    "good_excellent": 3
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 0,
+    "variant": "rule_scores__source_ge_top_decile",
+    "source": "pilot",
+    "n": 110,
+    "k": 11,
+    "good_excellent": 9
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 0,
+    "variant": "learned_heuristics__source_macro_f1",
+    "source": "golden",
+    "n": 239,
+    "k": 24,
+    "good_excellent": 3
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 0,
+    "variant": "learned_heuristics__source_macro_f1",
+    "source": "pilot",
+    "n": 110,
+    "k": 11,
+    "good_excellent": 8
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 0,
+    "variant": "learned_heuristics__source_ge_top_decile",
+    "source": "golden",
+    "n": 239,
+    "k": 24,
+    "good_excellent": 3
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 0,
+    "variant": "learned_heuristics__source_ge_top_decile",
+    "source": "pilot",
+    "n": 110,
+    "k": 11,
+    "good_excellent": 8
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 1,
+    "variant": "tfidf_only",
+    "source": "golden",
+    "n": 258,
+    "k": 26,
+    "good_excellent": 6
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 1,
+    "variant": "tfidf_only",
+    "source": "pilot",
+    "n": 91,
+    "k": 10,
+    "good_excellent": 7
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 1,
+    "variant": "learned_heuristics_only",
+    "source": "golden",
+    "n": 258,
+    "k": 26,
+    "good_excellent": 8
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 1,
+    "variant": "learned_heuristics_only",
+    "source": "pilot",
+    "n": 91,
+    "k": 10,
+    "good_excellent": 5
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 1,
+    "variant": "rule_scores__source_macro_f1",
+    "source": "golden",
+    "n": 258,
+    "k": 26,
+    "good_excellent": 6
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 1,
+    "variant": "rule_scores__source_macro_f1",
+    "source": "pilot",
+    "n": 91,
+    "k": 10,
+    "good_excellent": 7
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 1,
+    "variant": "rule_scores__source_ge_top_decile",
+    "source": "golden",
+    "n": 258,
+    "k": 26,
+    "good_excellent": 6
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 1,
+    "variant": "rule_scores__source_ge_top_decile",
+    "source": "pilot",
+    "n": 91,
+    "k": 10,
+    "good_excellent": 7
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 1,
+    "variant": "learned_heuristics__source_macro_f1",
+    "source": "golden",
+    "n": 258,
+    "k": 26,
+    "good_excellent": 7
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 1,
+    "variant": "learned_heuristics__source_macro_f1",
+    "source": "pilot",
+    "n": 91,
+    "k": 10,
+    "good_excellent": 7
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 1,
+    "variant": "learned_heuristics__source_ge_top_decile",
+    "source": "golden",
+    "n": 258,
+    "k": 26,
+    "good_excellent": 6
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 1,
+    "variant": "learned_heuristics__source_ge_top_decile",
+    "source": "pilot",
+    "n": 91,
+    "k": 10,
+    "good_excellent": 7
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 2,
+    "variant": "tfidf_only",
+    "source": "golden",
+    "n": 242,
+    "k": 25,
+    "good_excellent": 6
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 2,
+    "variant": "tfidf_only",
+    "source": "pilot",
+    "n": 107,
+    "k": 11,
+    "good_excellent": 9
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 2,
+    "variant": "learned_heuristics_only",
+    "source": "golden",
+    "n": 242,
+    "k": 25,
+    "good_excellent": 5
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 2,
+    "variant": "learned_heuristics_only",
+    "source": "pilot",
+    "n": 107,
+    "k": 11,
+    "good_excellent": 6
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 2,
+    "variant": "rule_scores__source_macro_f1",
+    "source": "golden",
+    "n": 242,
+    "k": 25,
+    "good_excellent": 6
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 2,
+    "variant": "rule_scores__source_macro_f1",
+    "source": "pilot",
+    "n": 107,
+    "k": 11,
+    "good_excellent": 9
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 2,
+    "variant": "rule_scores__source_ge_top_decile",
+    "source": "golden",
+    "n": 242,
+    "k": 25,
+    "good_excellent": 6
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 2,
+    "variant": "rule_scores__source_ge_top_decile",
+    "source": "pilot",
+    "n": 107,
+    "k": 11,
+    "good_excellent": 9
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 2,
+    "variant": "learned_heuristics__source_macro_f1",
+    "source": "golden",
+    "n": 242,
+    "k": 25,
+    "good_excellent": 5
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 2,
+    "variant": "learned_heuristics__source_macro_f1",
+    "source": "pilot",
+    "n": 107,
+    "k": 11,
+    "good_excellent": 9
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 2,
+    "variant": "learned_heuristics__source_ge_top_decile",
+    "source": "golden",
+    "n": 242,
+    "k": 25,
+    "good_excellent": 6
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 2,
+    "variant": "learned_heuristics__source_ge_top_decile",
+    "source": "pilot",
+    "n": 107,
+    "k": 11,
+    "good_excellent": 9
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 3,
+    "variant": "tfidf_only",
+    "source": "golden",
+    "n": 249,
+    "k": 25,
+    "good_excellent": 7
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 3,
+    "variant": "tfidf_only",
+    "source": "pilot",
+    "n": 99,
+    "k": 10,
+    "good_excellent": 4
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 3,
+    "variant": "learned_heuristics_only",
+    "source": "golden",
+    "n": 249,
+    "k": 25,
+    "good_excellent": 3
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 3,
+    "variant": "learned_heuristics_only",
+    "source": "pilot",
+    "n": 99,
+    "k": 10,
+    "good_excellent": 4
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 3,
+    "variant": "rule_scores__source_macro_f1",
+    "source": "golden",
+    "n": 249,
+    "k": 25,
+    "good_excellent": 7
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 3,
+    "variant": "rule_scores__source_macro_f1",
+    "source": "pilot",
+    "n": 99,
+    "k": 10,
+    "good_excellent": 4
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 3,
+    "variant": "rule_scores__source_ge_top_decile",
+    "source": "golden",
+    "n": 249,
+    "k": 25,
+    "good_excellent": 7
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 3,
+    "variant": "rule_scores__source_ge_top_decile",
+    "source": "pilot",
+    "n": 99,
+    "k": 10,
+    "good_excellent": 4
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 3,
+    "variant": "learned_heuristics__source_macro_f1",
+    "source": "golden",
+    "n": 249,
+    "k": 25,
+    "good_excellent": 7
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 3,
+    "variant": "learned_heuristics__source_macro_f1",
+    "source": "pilot",
+    "n": 99,
+    "k": 10,
+    "good_excellent": 4
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 3,
+    "variant": "learned_heuristics__source_ge_top_decile",
+    "source": "golden",
+    "n": 249,
+    "k": 25,
+    "good_excellent": 7
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 3,
+    "variant": "learned_heuristics__source_ge_top_decile",
+    "source": "pilot",
+    "n": 99,
+    "k": 10,
+    "good_excellent": 4
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 4,
+    "variant": "tfidf_only",
+    "source": "golden",
+    "n": 255,
+    "k": 26,
+    "good_excellent": 6
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 4,
+    "variant": "tfidf_only",
+    "source": "pilot",
+    "n": 93,
+    "k": 10,
+    "good_excellent": 5
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 4,
+    "variant": "learned_heuristics_only",
+    "source": "golden",
+    "n": 255,
+    "k": 26,
+    "good_excellent": 6
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 4,
+    "variant": "learned_heuristics_only",
+    "source": "pilot",
+    "n": 93,
+    "k": 10,
+    "good_excellent": 6
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 4,
+    "variant": "rule_scores__source_macro_f1",
+    "source": "golden",
+    "n": 255,
+    "k": 26,
+    "good_excellent": 6
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 4,
+    "variant": "rule_scores__source_macro_f1",
+    "source": "pilot",
+    "n": 93,
+    "k": 10,
+    "good_excellent": 5
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 4,
+    "variant": "rule_scores__source_ge_top_decile",
+    "source": "golden",
+    "n": 255,
+    "k": 26,
+    "good_excellent": 6
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 4,
+    "variant": "rule_scores__source_ge_top_decile",
+    "source": "pilot",
+    "n": 93,
+    "k": 10,
+    "good_excellent": 5
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 4,
+    "variant": "learned_heuristics__source_macro_f1",
+    "source": "golden",
+    "n": 255,
+    "k": 26,
+    "good_excellent": 6
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 4,
+    "variant": "learned_heuristics__source_macro_f1",
+    "source": "pilot",
+    "n": 93,
+    "k": 10,
+    "good_excellent": 6
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 4,
+    "variant": "learned_heuristics__source_ge_top_decile",
+    "source": "golden",
+    "n": 255,
+    "k": 26,
+    "good_excellent": 6
+  },
+  {
+    "scheme": "duplicate_grouped",
+    "outer_fold": 4,
+    "variant": "learned_heuristics__source_ge_top_decile",
+    "source": "pilot",
+    "n": 93,
+    "k": 10,
+    "good_excellent": 5
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 0,
+    "variant": "tfidf_only",
+    "source": "golden",
+    "n": 436,
+    "k": 44,
+    "good_excellent": 9
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 0,
+    "variant": "tfidf_only",
+    "source": "pilot",
+    "n": 55,
+    "k": 6,
+    "good_excellent": 2
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 0,
+    "variant": "learned_heuristics_only",
+    "source": "golden",
+    "n": 436,
+    "k": 44,
+    "good_excellent": 4
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 0,
+    "variant": "learned_heuristics_only",
+    "source": "pilot",
+    "n": 55,
+    "k": 6,
+    "good_excellent": 1
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 0,
+    "variant": "rule_scores__source_macro_f1",
+    "source": "golden",
+    "n": 436,
+    "k": 44,
+    "good_excellent": 9
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 0,
+    "variant": "rule_scores__source_macro_f1",
+    "source": "pilot",
+    "n": 55,
+    "k": 6,
+    "good_excellent": 2
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 0,
+    "variant": "rule_scores__source_ge_top_decile",
+    "source": "golden",
+    "n": 436,
+    "k": 44,
+    "good_excellent": 9
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 0,
+    "variant": "rule_scores__source_ge_top_decile",
+    "source": "pilot",
+    "n": 55,
+    "k": 6,
+    "good_excellent": 1
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 0,
+    "variant": "learned_heuristics__source_macro_f1",
+    "source": "golden",
+    "n": 436,
+    "k": 44,
+    "good_excellent": 9
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 0,
+    "variant": "learned_heuristics__source_macro_f1",
+    "source": "pilot",
+    "n": 55,
+    "k": 6,
+    "good_excellent": 2
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 0,
+    "variant": "learned_heuristics__source_ge_top_decile",
+    "source": "golden",
+    "n": 436,
+    "k": 44,
+    "good_excellent": 9
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 0,
+    "variant": "learned_heuristics__source_ge_top_decile",
+    "source": "pilot",
+    "n": 55,
+    "k": 6,
+    "good_excellent": 2
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 1,
+    "variant": "tfidf_only",
+    "source": "golden",
+    "n": 336,
+    "k": 34,
+    "good_excellent": 4
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 1,
+    "variant": "tfidf_only",
+    "source": "pilot",
+    "n": 56,
+    "k": 6,
+    "good_excellent": 4
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 1,
+    "variant": "learned_heuristics_only",
+    "source": "golden",
+    "n": 336,
+    "k": 34,
+    "good_excellent": 6
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 1,
+    "variant": "learned_heuristics_only",
+    "source": "pilot",
+    "n": 56,
+    "k": 6,
+    "good_excellent": 2
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 1,
+    "variant": "rule_scores__source_macro_f1",
+    "source": "golden",
+    "n": 336,
+    "k": 34,
+    "good_excellent": 4
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 1,
+    "variant": "rule_scores__source_macro_f1",
+    "source": "pilot",
+    "n": 56,
+    "k": 6,
+    "good_excellent": 4
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 1,
+    "variant": "rule_scores__source_ge_top_decile",
+    "source": "golden",
+    "n": 336,
+    "k": 34,
+    "good_excellent": 3
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 1,
+    "variant": "rule_scores__source_ge_top_decile",
+    "source": "pilot",
+    "n": 56,
+    "k": 6,
+    "good_excellent": 4
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 1,
+    "variant": "learned_heuristics__source_macro_f1",
+    "source": "golden",
+    "n": 336,
+    "k": 34,
+    "good_excellent": 4
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 1,
+    "variant": "learned_heuristics__source_macro_f1",
+    "source": "pilot",
+    "n": 56,
+    "k": 6,
+    "good_excellent": 4
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 1,
+    "variant": "learned_heuristics__source_ge_top_decile",
+    "source": "golden",
+    "n": 336,
+    "k": 34,
+    "good_excellent": 4
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 1,
+    "variant": "learned_heuristics__source_ge_top_decile",
+    "source": "pilot",
+    "n": 56,
+    "k": 6,
+    "good_excellent": 4
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 2,
+    "variant": "tfidf_only",
+    "source": "golden",
+    "n": 122,
+    "k": 13,
+    "good_excellent": 2
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 2,
+    "variant": "tfidf_only",
+    "source": "pilot",
+    "n": 164,
+    "k": 17,
+    "good_excellent": 13
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 2,
+    "variant": "learned_heuristics_only",
+    "source": "golden",
+    "n": 122,
+    "k": 13,
+    "good_excellent": 2
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 2,
+    "variant": "learned_heuristics_only",
+    "source": "pilot",
+    "n": 164,
+    "k": 17,
+    "good_excellent": 12
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 2,
+    "variant": "rule_scores__source_macro_f1",
+    "source": "golden",
+    "n": 122,
+    "k": 13,
+    "good_excellent": 2
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 2,
+    "variant": "rule_scores__source_macro_f1",
+    "source": "pilot",
+    "n": 164,
+    "k": 17,
+    "good_excellent": 14
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 2,
+    "variant": "rule_scores__source_ge_top_decile",
+    "source": "golden",
+    "n": 122,
+    "k": 13,
+    "good_excellent": 2
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 2,
+    "variant": "rule_scores__source_ge_top_decile",
+    "source": "pilot",
+    "n": 164,
+    "k": 17,
+    "good_excellent": 14
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 2,
+    "variant": "learned_heuristics__source_macro_f1",
+    "source": "golden",
+    "n": 122,
+    "k": 13,
+    "good_excellent": 2
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 2,
+    "variant": "learned_heuristics__source_macro_f1",
+    "source": "pilot",
+    "n": 164,
+    "k": 17,
+    "good_excellent": 14
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 2,
+    "variant": "learned_heuristics__source_ge_top_decile",
+    "source": "golden",
+    "n": 122,
+    "k": 13,
+    "good_excellent": 2
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 2,
+    "variant": "learned_heuristics__source_ge_top_decile",
+    "source": "pilot",
+    "n": 164,
+    "k": 17,
+    "good_excellent": 13
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 3,
+    "variant": "tfidf_only",
+    "source": "golden",
+    "n": 184,
+    "k": 19,
+    "good_excellent": 6
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 3,
+    "variant": "tfidf_only",
+    "source": "pilot",
+    "n": 102,
+    "k": 11,
+    "good_excellent": 4
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 3,
+    "variant": "learned_heuristics_only",
+    "source": "golden",
+    "n": 184,
+    "k": 19,
+    "good_excellent": 8
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 3,
+    "variant": "learned_heuristics_only",
+    "source": "pilot",
+    "n": 102,
+    "k": 11,
+    "good_excellent": 3
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 3,
+    "variant": "rule_scores__source_macro_f1",
+    "source": "golden",
+    "n": 184,
+    "k": 19,
+    "good_excellent": 6
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 3,
+    "variant": "rule_scores__source_macro_f1",
+    "source": "pilot",
+    "n": 102,
+    "k": 11,
+    "good_excellent": 4
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 3,
+    "variant": "rule_scores__source_ge_top_decile",
+    "source": "golden",
+    "n": 184,
+    "k": 19,
+    "good_excellent": 6
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 3,
+    "variant": "rule_scores__source_ge_top_decile",
+    "source": "pilot",
+    "n": 102,
+    "k": 11,
+    "good_excellent": 4
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 3,
+    "variant": "learned_heuristics__source_macro_f1",
+    "source": "golden",
+    "n": 184,
+    "k": 19,
+    "good_excellent": 6
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 3,
+    "variant": "learned_heuristics__source_macro_f1",
+    "source": "pilot",
+    "n": 102,
+    "k": 11,
+    "good_excellent": 4
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 3,
+    "variant": "learned_heuristics__source_ge_top_decile",
+    "source": "golden",
+    "n": 184,
+    "k": 19,
+    "good_excellent": 6
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 3,
+    "variant": "learned_heuristics__source_ge_top_decile",
+    "source": "pilot",
+    "n": 102,
+    "k": 11,
+    "good_excellent": 4
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 4,
+    "variant": "tfidf_only",
+    "source": "golden",
+    "n": 165,
+    "k": 17,
+    "good_excellent": 1
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 4,
+    "variant": "tfidf_only",
+    "source": "pilot",
+    "n": 123,
+    "k": 13,
+    "good_excellent": 7
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 4,
+    "variant": "learned_heuristics_only",
+    "source": "golden",
+    "n": 165,
+    "k": 17,
+    "good_excellent": 1
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 4,
+    "variant": "learned_heuristics_only",
+    "source": "pilot",
+    "n": 123,
+    "k": 13,
+    "good_excellent": 7
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 4,
+    "variant": "rule_scores__source_macro_f1",
+    "source": "golden",
+    "n": 165,
+    "k": 17,
+    "good_excellent": 1
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 4,
+    "variant": "rule_scores__source_macro_f1",
+    "source": "pilot",
+    "n": 123,
+    "k": 13,
+    "good_excellent": 7
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 4,
+    "variant": "rule_scores__source_ge_top_decile",
+    "source": "golden",
+    "n": 165,
+    "k": 17,
+    "good_excellent": 2
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 4,
+    "variant": "rule_scores__source_ge_top_decile",
+    "source": "pilot",
+    "n": 123,
+    "k": 13,
+    "good_excellent": 7
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 4,
+    "variant": "learned_heuristics__source_macro_f1",
+    "source": "golden",
+    "n": 165,
+    "k": 17,
+    "good_excellent": 1
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 4,
+    "variant": "learned_heuristics__source_macro_f1",
+    "source": "pilot",
+    "n": 123,
+    "k": 13,
+    "good_excellent": 7
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 4,
+    "variant": "learned_heuristics__source_ge_top_decile",
+    "source": "golden",
+    "n": 165,
+    "k": 17,
+    "good_excellent": 1
+  },
+  {
+    "scheme": "source_disjoint",
+    "outer_fold": 4,
+    "variant": "learned_heuristics__source_ge_top_decile",
+    "source": "pilot",
+    "n": 123,
+    "k": 13,
+    "good_excellent": 7
+  }
+]

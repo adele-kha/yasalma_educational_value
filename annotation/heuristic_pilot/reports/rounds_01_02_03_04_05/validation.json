@@ -1,0 +1,24 @@
+{
+  "rows": 500,
+  "successful_annotations": 500,
+  "unique_crawl_ids": 500,
+  "unique_fineweb_ids": 500,
+  "unique_normalized_texts": 500,
+  "rounds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "allocation": {
+    "high_original": 100,
+    "none": 200,
+    "high_expanded": 100,
+    "random_control": 50,
+    "uncertain": 50
+  },
+  "configuration_and_prompt_unchanged": true,
+  "all_source_and_prediction_checks_passed": true,
+  "hf_modified": false
+}

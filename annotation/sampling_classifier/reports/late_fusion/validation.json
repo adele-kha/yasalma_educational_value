@@ -1,0 +1,28 @@
+{
+  "reserved_golden": 311,
+  "holdout_predictions": 0,
+  "inner_folds": 30,
+  "outer_folds": 10,
+  "outer_test_used_for_alpha_selection": false,
+  "all_inner_ids_within_outer_training": true,
+  "new_llm_calls": 0,
+  "current_10k_modified": false,
+  "variants": [
+    "tfidf_only",
+    "learned_heuristics_only",
+    "rule_scores__source_macro_f1",
+    "rule_scores__source_ge_top_decile",
+    "learned_heuristics__source_macro_f1",
+    "learned_heuristics__source_ge_top_decile"
+  ],
+  "metric_records": 24,
+  "new_model_fits": 70,
+  "reused_outer_tfidf_models": 10,
+  "alpha_selections_audited": 40,
+  "all_nested_fold_partitions_verified": true,
+  "recomputed_macro_f1_records": 24,
+  "unchanged_tfidf_reference_records": 4,
+  "oof_records": 20916,
+  "max_probability_row_sum_error": 3.3306690738754696e-16,
+  "unit_tests_passed": 11
+}

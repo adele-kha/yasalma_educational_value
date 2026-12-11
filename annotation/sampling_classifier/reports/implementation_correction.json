@@ -1,0 +1,5 @@
+{
+  "reason": "Correct log-loss probability-column order before completed CV results; add fold checkpoints and dependency hashes. Hyperparameters, grouping, labels, folds and frozen holdout unchanged.",
+  "old_code": "ff99ca27533845cb972808b487c0643cf59a1205e61adf2c0745ca7f9de2cc9f",
+  "new_code": "40ac274e3eb7e2045721d499931c3b60a8b65c6d3ba9b49f565c08d86ef56bb8"
+}

@@ -1,5 +1,71 @@
 # FineWeb/plain → crawl-res/Markdown mapping
 
+## Selected public columns
+
+`full_mapping_policy.json` records the selected schema in `public_columns` and
+`test_additional_columns`. Train has 10 alignment fields; test adds the original
+human, Qwen and Muse labels, class merges, annotator IDs and model names (28
+columns total). Separate HF configurations named `train` and `test` support the
+different schemas, each with its corresponding split. Train is the default.
+
+To update a previously published snapshot without repeating matching:
+
+```sh
+uv run --env-file .env python mapping/project_dataset_columns.py
+```
+
+The projector pins the current HF commit, downloads one source shard per worker,
+compares every retained value after rewriting, and preuploads the new Parquet
+files. A single commit replaces the data and description together. The card
+includes per-split match counts/percentages and distinct-source coverage. Source
+shards are removed after comparison; projected exports are removed after remote
+checksums are verified. Small audit reports remain in `reports/column_projection`.
+
+## Full-corpus train/test publication
+
+The full mapping update uses `full_mapping_policy.json` and the existing pinned
+source caches. Its published `test` is the unchanged 1,557-row golden mapping;
+`train` contains candidate pairs and unmatched source records after golden-related
+quarantine. The public train schema omits educational annotations; test retains
+the selected human/model annotation fields. This workflow supersedes the
+historical exact-only acceptance rules below for this publication.
+
+```sh
+uv run --env-file .env python mapping/full_mapping.py index
+uv run --env-file .env python mapping/publish_full_mapping.py --compact-index-only
+uv run --env-file .env python mapping/run_full_mapping_update.py
+```
+
+The first two index jobs may run concurrently. The supervisor waits for both,
+then runs alignment and publication sequentially. Do not launch another alignment
+or publisher while it is active. Inputs, code and policy are fingerprinted;
+changing them requires a separate cache. Completed source-shard inventories and
+verified upload receipts allow retries without repeating completed downloads.
+
+The five categories are `exact_match`, `same_page`, `near_match`, `weak_match`
+and `not_found`. Retrieval uses literal text and URL evidence, with approximate
+rare-word fallback; it does not guarantee recovery of every true counterpart.
+Multiple pairs can share a source record. Unmatched records from both sources
+are retained with a null missing text and an explicit `mapping_direction`.
+
+Publication stages bounded Parquet files on `full-mapping-build`, verifies their
+remote SHA-256 hashes, then updates main and its split configuration in one commit.
+LFS contents are preuploaded and committed together, honoring the server's
+`Retry-After` response for commit quotas. Pending exports are bounded by
+`MAPPING_PENDING_UPLOAD_GB` (8 GiB by default) and a 2 GiB free-disk floor; local
+files remain until the batch commit and remote checksum checks succeed.
+Each verified local export shard is then deleted. Aggregate counts and
+publication provenance are saved in `reports/full_mapping/`; working source
+caches remain separate from export files.
+
+After successful publication, the publisher automatically verifies main's
+uploaded hashes again, retains the manifests/receipts in the report folder,
+and removes the generated local dataset directories and source caches.
+`uv run --env-file .env python mapping/cleanup_published_mapping.py` can retry
+cleanup independently if it is interrupted. Subsequent
+data work can stream from Hugging Face; rebuilding older pipelines requires
+recovering their inputs from the pinned source revisions.
+
 Identify and pin inputs, recover reference provenance, match the web corpus,
 audit candidates, and exclude reference overlaps. Annotation-set selection is
 deferred until a specific sampling policy is agreed. No LLM inference or

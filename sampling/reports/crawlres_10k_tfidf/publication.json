@@ -1,0 +1,21 @@
+{
+  "repo_id": "yasalma/crawl-res-llm-annotation-10k-subset",
+  "url": "https://huggingface.co/datasets/yasalma/crawl-res-llm-annotation-10k-subset",
+  "revision": "4dc24eec11ed300071cac158775a3154ff7d3ef9",
+  "rows": 10000,
+  "fixed_qwen_pilot": 500,
+  "fresh_unannotated": 9500,
+  "new_llm_calls": 0,
+  "pool_counts": {
+    "fixed_pilot": 500,
+    "good_excellent_ranked": 5000,
+    "random_control": 500,
+    "none_ranked": 2500,
+    "minimal_basic_ranked": 1000,
+    "problematic_diagnostic": 100,
+    "uncertainty": 400
+  },
+  "sample_sha256": "4e0a9284f5968f6d3dceb38391ed7f31f63001d633e11d2af1f70a62150281bd",
+  "streaming_loader_verified": true,
+  "published_at": "2026-12-08T21:15:41.559443+00:00"
+}

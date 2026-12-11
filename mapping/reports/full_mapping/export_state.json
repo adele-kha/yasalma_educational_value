@@ -1,0 +1,6 @@
+{
+  "parent_main": "08d699430c81deec334f9f90640a38ceb1baf2b1",
+  "manifest_sha256": "098fdda85bf38c911e66f9338853b8c00bf85a4a6ac8e49fc5702d81877f862c",
+  "exporter_sha256": "7be5abf5644b5d84e3cdcb8ce897ebb3b4b25bf82054e30dff1bff99e90f5c84",
+  "transport": "preupload_then_bulk_commit"
+}

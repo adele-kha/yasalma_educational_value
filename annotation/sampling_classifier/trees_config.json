@@ -1,0 +1,9 @@
+{
+  "seed": 20261123,
+  "svd_components": 96,
+  "svd_iterations": 5,
+  "workers": 4,
+  "random_forest": {"n_estimators": 250, "min_samples_leaf": 3, "max_features": "sqrt", "max_depth": null},
+  "xgboost": {"n_estimators": 250, "max_depth": 3, "learning_rate": 0.05, "min_child_weight": 3, "reg_lambda": 5, "subsample": 0.9, "colsample_bytree": 0.8},
+  "variants": ["rf_tfidf", "rf_svd", "rf_svd_heuristics", "xgb_svd", "xgb_svd_heuristics", "xgb_heuristics_only", "lr_svd_control"]
+}

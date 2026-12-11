@@ -1,0 +1,20 @@
+[
+  {
+    "configuration": "train",
+    "split": "train",
+    "columns": 10,
+    "readable": true,
+    "human_labels_present": false,
+    "qwen_labels_present": false,
+    "muse_labels_present": false
+  },
+  {
+    "configuration": "test",
+    "split": "test",
+    "columns": 28,
+    "readable": true,
+    "human_labels_present": true,
+    "qwen_labels_present": true,
+    "muse_labels_present": true
+  }
+]

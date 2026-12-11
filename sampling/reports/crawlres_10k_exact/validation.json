@@ -1,0 +1,11 @@
+{
+  "validated_rows": 10000,
+  "exact_matches_verified": 10000,
+  "current_mapping_values_verified": 10000,
+  "unique_ids": 10000,
+  "unique_urls": 9916,
+  "unique_text_hashes": 10000,
+  "golden_and_reserved_test_checks_passed": true,
+  "near_duplicate_pairs": 0,
+  "llm_calls": 0
+}

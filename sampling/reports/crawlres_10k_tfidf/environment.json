@@ -1,0 +1,7 @@
+{
+  "python": "3.13.2 (main, Mar 27 2025, 21:24:30) [Clang 14.0.0 (clang-1400.0.29.202)]",
+  "sklearn": "1.9.1",
+  "numpy": "2.5.4",
+  "pyarrow": "26.0.0",
+  "huggingface_hub": "1.33.0"
+}
